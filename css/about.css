@@ -1,0 +1,43 @@
+.grey-background {
+  background-color: #f5f1f1 !important;
+}
+
+.white-background {
+  background-color: #fff;
+}
+
+.about-page-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-page-img img {
+  /* width: 80%; */
+  height: 300px;
+}
+
+.white-background ul {
+  padding-left: 13px;
+}
+
+.message-section p {
+  text-align: center;
+}
+
+.directors {
+  margin-top: 30px;
+}
+
+.directors p {
+  text-align: left;
+}
+
+.directors p span {
+  /* color: #e01f22; */
+  font-weight: bold;
+}
+
+.names {
+  color: #e01f22;
+}

@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Nutech Contracts | MEP Services | Electrical Services | Interior Fitouts | Clean Room </title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"/>
+
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+
+<!-- index.css -->
+
+<link rel="stylesheet" href="./css/index.css" />
+<link rel="stylesheet" href="./css/contact.css" />
+<!-- Roboto -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+<!-- Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+
+<!-- odometer  -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css"/>
+
+<!-- bebase bueue -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+
+<!-- slider -->
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/>
+<!-- css -->
+<link rel="stylesheet" href="./css/careers.css" />
+<link rel="stylesheet" href="./css/about.css" />
+<script src="https://cdn.jsdelivr.net/npm/@svgdotjs/svg.js"></script>
+<style>
+body {
+}
+#drawing-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.center-img {
+    width: 150px;
+    height: 150px;
+    /* border: 1px solid red; */
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 39%;
+    left: 38%;
+    transition: transform 0.3s ease-in-out;
+}
+.desc-outer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    transition: opacity 0.3s ease-in-out;
+}
+.description {
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    transition: opacity 0.3s ease-in-out;
+}
+.head-desc {
+    color: red;
+}
+.stroke-line {
+    stroke: grey;
+    stroke-width: 10;
+    transition: stroke-width 0.4s ease-in-out, stroke 0.4s ease-in-out;
+}
+.stroke-line:hover {
+    stroke: red;
+    stroke-width: 18;
+}
+</style>
+</head>
+<body><!-- Top Bar -->
+<div class="nutech-navbar-wrapper">
+  <div class="container">
+    <div class="nutech-navbar">
+      <div class="nutech-logo"><a href="./index.html"><img src="./gallery/logos/nav-logo.png" alt="" srcset=""></a></div>
+      <div class="nutech-menu-toggle" id="nutechToggleBtn"> <i class="fas fa-bars" id="nutechToggleIcon"></i> </div>
+    </div>
+  </div>
+  
+  <!-- Overlay -->
+  <div class="nutech-overlay" id="nutechOverlay"></div>
+  
+  <!-- Sidebar -->
+  <div class="nutech-sidebar" id="nutechSidebar"> 
+    <!-- Main Menu -->
+    <ul class="nutech-menu visible" id="nutechMainMenu">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./solutions.html">Solutions</a></li>
+      <li id="nutechOpenServices"> Sectors <i class="fas fa-angle-right"></i> </li>
+      <li><a href="./projects111.html">Projects</a></li>
+      <li><a href="./careers.html">Careers</a></li>
+      <li id="nutechOpenProjects"> Contact <i class="fas fa-angle-right"></i> </li>
+    </ul>
+    
+    <!-- Services Submenu -->
+    <ul class="nutech-submenu" id="nutechServicesSubmenu">
+      <li class="nutech-back" id="nutechBackFromServices"> <i class="fas fa-angle-left"></i> Back </li> <li> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"  alt="Infrastructure "/>  <h6>Infrastructure</h6>  </a> </li>
+      <li> <a href="./interior-fit-outs.html"> <img src="./gallery/homeVideos/interior-fitouts.png"  alt="Infrastructure "/>
+        <h6>Interior Fitouts</h6>
+        </a> </li>
+      <li> <a href="./data-center.html"> <img src="./gallery/homeVideos/data-center.png"  alt="Infrastructure "/>
+        <h6>Data Center</h6>
+        </a> </li>
+      <li> <a href="./renewable-energy.html"> <img src="./gallery/homeVideos/renewable-energy.png"  alt="Infrastructure "/>
+        <h6>Renewable Energy</h6>
+        </a> </li>
+      <li> <a href="./transmission-distribution.html"> <img src="./gallery/homeVideos/tranmission-distribution.png"  alt="Infrastructure "/>
+        <h6>Transmission & Distribution</h6>
+        </a> </li>
+      <li> <a href="./cleaning-room.html"> <img src="./gallery/homeVideos/clean-room.png"  alt="Infrastructure "/>
+        <h6>Clean Rooms</h6>
+        </a> </li>
+    </ul>
+    
+    <!-- Projects Submenu -->
+    <ul class="nutech-submenu" id="nutechProjectsSubmenu">
+      <li class="nutech-back" id="nutechBackFromProjects"> <i class="fas fa-angle-left"></i> Back </li>
+      <li> <a href="./contact.php">Contact Us</a></li>
+      <li><a href="./vendor-registration.php">Vendor Registration</a></li>
+    </ul>
+  </div>
+</div>
+	
+<nav class="navbar navbar-expand-xl navbar-light cust-navbar home-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a> 
+    <!--    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"></span> </button> -->
+    <button
+        id="hamburger-outer"
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+    <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item active1"> <a class="nav-link active" href="./index.html">Home</a> </li>
+        <li class="nav-item"><a class="nav-link" href="./about.html">About </a></li> 
+        <li class="nav-item active1"> <a class="nav-link active" href="./solutions.html">Solutions</a> </li>
+        <li class="nav-item cust-dropdown" id="drop-1"> <a class="nav-link" href="#">Sectors<i class="fas fa-chevron-down"></i></a><!-- mega dropdown section -->
+          <div class="mega-dropdown">
+            <div class="container">
+              <div class="row">
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"                         alt="Infrastructure "/>
+                    <h4>Infrastructure</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./interior-fit-outs.html"> <img
+                          src="./gallery/homeVideos/interior-fitouts.png"
+                          alt="Interior fit outs"/>
+                    <h4>Interior Fit Outs</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./data-center.html"> <img
+                          src="./gallery/homeVideos/data-center.png"
+                          alt="Data Center"/>
+                    <h4>Data Center</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./renewable-energy.html"
+                        ><img
+                          src="./gallery/homeVideos/renewable-energy.png"
+                          alt="Renewable Energy"/>
+                    <h4>Renewable Energy</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./transmission-distribution.html"> <img
+                          src="./gallery/homeVideos/tranmission-distribution.png"
+                          alt="Transmission & Distribution"/>
+                    <h4>Transmission & Distribution</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./cleaning-room.html"> <img
+                          src="./gallery/homeVideos/clean-room.png"
+                          alt="Cleaning Room"/>
+                    <h4>Clean Room</h4>
+                    </a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"> <a class="nav-link" href="./projects111.html">Projects </a> </li>
+        <li class="nav-item"><a class="nav-link" href="./csr-initiatives.html">CSR Initiatives</a></li>
+        <!-- <li class="nav-item"> <a class="nav-link" href="./press-release.html">Press Release </a> </li>-->
+        
+        <li class="nav-item"><a class="nav-link" href="./careers.html">Careers</a></li>
+        <!--<li class="nav-item"> <a class="nav-link" href="./careers.html">Career </a> </li>-->
+        <li class="nav-item dropdown-top-heading"  id="drop-2"> <a class="nav-link" href="#"> Contact <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul>
+                <li><a href="contact.php">Contact</a></li>
+                <li> <a href="vendor-registration.php">Vendor Registration</a> </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Header navbar End--> 
+<style>
+  .cust-navbar {
+background-color: black !important;
+}
+.dropdown-1 a {
+color: rgb(0, 0, 0) !important;
+text-decoration: none;
+}
+</style>
+<script>
+window.addEventListener("scroll", function () {
+let navbar = document.querySelector(".cust-navbar");
+if (window.scrollY > 50) {
+  navbar.classList.add("scrolled");
+} else {
+  navbar.classList.remove("scrolled");
+}
+});
+</script>
+<style>
+.scrolled {
+background-color: black !important;
+transition: background-color 0.3s ease-in-out;
+}
+</style>
+
+
+
+<!-- Breadcrumb Section Start -->
+
+<div class="container-hero-body">
+  <div class="container-hero contact-container-hero"> 
+    <!-- Background GIF -->
+    <div class="background"> <img
+            src="./gallery/about-section.jpg"
+            alt="About Nutech Contracts "/> </div>
+    <!-- Black Overlay -->
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="underline-text">Clients</h1>
+    </div>
+  </div>
+</div>
+
+<!-- Breadcrumb Section End --> 
+
+<!-- section-4 -->
+<section class="section-4 white-background">
+  <div class="container">
+    <div class="title-container text-center">
+      <div class="small-text">OUR CLIENTS</div>
+      <div class="main-title">Delivering Quality Solutions for Our Valued Clients</div>
+    </div>
+    
+    <!-- Start of the Grid -->
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/amazon (1).png"
+              alt="Amazon"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/sify (1).png"
+              alt="Apple"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/google (2).png"
+              alt="Google"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/ctrk (1).png"
+              alt="Nvidia"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/facebook-smalal.webp"
+              alt="Facebook"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/images (1)-wipro.png"
+              alt="Wipro"
+              class="client-logo"/> </div>
+    </div>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/paytm.png"
+              alt="Microsoft"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/bharti.png"
+              alt="Samsung"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/icon-4-barclay.png"
+              alt="Barclays"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/American-Express-Color2.png"
+              alt="American Express"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/ibm (1).png"
+              alt="IBM"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/barcmaggk.png"
+              alt="LinkedIn"
+              class="client-logo"/> </div>
+    </div>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/cadence.png"
+              alt="Cadence"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/pvrcinemas.png"
+              alt="PVR Cinemas"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/barcmak.png"
+              alt="MakeMyTrip"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/images (1)--stryker.png"
+              alt="Stryker"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/barcmaggk (3).png"
+              alt="Iron Mountain"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/barcmaggk (4).png"
+              alt="Zomato"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/_1511456315_653_apple-mobile.jpg"
+              alt="Amazon"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img src="gallery/logos/info.png" alt="Apple" class="client-logo" /> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/new-bank-of-america-logo_1200xx3000-1688-0-356 (1).jpg"
+              alt="Google"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/01-nvidia-logo-vert-500x200-2c50-d@2x.png"
+              alt="Nvidia"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/fortis.png"
+              alt="Facebook"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/sapient.png"
+              alt="Wipro"
+              class="client-logo"/> </div>
+    </div>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/cococola.png"
+              alt="Microsoft"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/sumsung (1).png"
+              alt="Samsung"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/ey.png"
+              alt="Barclays"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/adidas (1).png"
+              alt="American Express"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/images (1)-metlife.png"
+              alt="IBM"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/vnyl.png"
+              alt="LinkedIn"
+              class="client-logo"/> </div>
+    </div>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/tcs3.png"
+              alt="Cadence"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/sony23.png"
+              alt="PVR Cinemas"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/optum2.png"
+              alt="MakeMyTrip"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/ciena3.png"
+              alt="Stryker"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/haier_logo6.jpg"
+              alt="Iron Mountain"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+          > <img
+              src="gallery/logos/link (3).png"
+              alt="Zomato"
+              class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/ashoka (1).png"
+                alt="Amazon"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img src="gallery/logos/jubilant.png" alt="Apple" class="client-logo" /> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/ascendas (1).png"
+                alt="Google"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/skootr.png"
+                alt="Nvidia"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/smbc.png"
+                alt="Facebook"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/ikead.png"
+                alt="Wipro"
+                class="client-logo"/> </div>
+    </div>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/kotak (1).png"
+                alt="Microsoft"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/hdfc.png"
+                alt="Samsung"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/mastercard (1).png"
+                alt="Barclays"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/citi.png"
+                alt="American Express"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/mercer.png"
+                alt="IBM"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/encore.png"
+                alt="LinkedIn"
+                class="client-logo"/> </div>
+    </div>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/saxo.png"
+                alt="Cadence"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/jcb.png"
+                alt="PVR Cinemas"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/Macquarie.png"
+                alt="MakeMyTrip"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/indian oil (1).png"
+                alt="Stryker"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/concentrix (1).png"
+                alt="Iron Mountain"
+                class="client-logo"/> </div>
+      <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+            > <img
+                src="gallery/logos/pwc (1).png"
+                alt="Zomato"
+                class="client-logo"/> </div>
+      <div class="row text-center justify-content-center">
+        <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+              > <img
+                  src="gallery/logos/ericsson.png"
+                  alt="Iron Mountain"
+                  class="client-logo"/> </div>
+        <div class="col-md-2 col-4 d-flex justify-content-center align-items-center"
+              > <img
+                  src="gallery/logos/free.png"
+                  alt="Zomato"
+                  class="client-logo"/> </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+</section>
+<style>
+      .client-logo {
+        max-width: 100%;
+        height: 60px; /* Ensures equal size */
+        object-fit: contain; /* Keeps aspect ratio */
+        margin: 10px;
+      }
+
+      @media (max-width: 768px) {
+        .client-logo {
+          height: 50px; /* Adjust for mobile */
+        }
+      }
+    </style>
+
+<!-- section-4 --> 
+
+<!-- Footer Start Here -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 company-description">
+        <h4>Nutech</h4>
+        <p>Nutech delivers innovative, sustainable solutions in Interior Fit-outs, Renewable Energy, Data Centers, Clean Rooms, and Transmission & Distribution. We specialize in providing comprehensive 360° project solutions, offering a full range of MEP (Mechanical, Electrical, and Plumbing) as well as Civil and Interior services for both multinational corporations and domestics.</p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-4 col-xl-4 contact">
+        <!-- <h4>Address</h4> -->
+         
+        <p><b>Head Office</b></p>
+        <p class="footer-adresses-block">  <span><i class="fas fa-map-marker-alt"></i></span> <span>Plot-56, Pocket-1, Jasola Vihar, New Delhi - 110025 </span> </p>     
+       
+       <p><b>Branch Office</b></p>
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Shop No 87, S No 9/2, J J Chambers, Yerwada, Pune, Maharashtra, 411006 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>First Floor, 1-87/12, Rai Durg Shaikpet, Hyderabad, Telangana, 500008 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Unit No 204, 2nd Floor, Sofia Choice, St Mark Road, Bangalore-560001.  </span> </p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-2 col-xl-2 quick-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="csr-initiatives.html">CSR Initiatives</a></li><!--  <li><a href="press-release.html">Press Release</a></li>-->
+          <li><a href="solutions.html">Solutions</a></li>
+		  <li><a href="projects.html">Projects</a></li>
+			<li><a href="careers.html">Career</a></li>
+          <li><a href="clients.html">Our Clients</a></li>
+          <li><a href="contact.php">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 follow">
+        <h4>Contact Us</h4>
+         <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-98100 45028</span></p>
+           <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-81308 02381</span></p>
+        <p><i class="fas fa-envelope"></i> <span>info@nutechcontracts.com </span></p>
+        <br><h4>Follow Us at</h4>
+	<ul class="social-icons">
+          <li> <a href="#"><i class="fab fa-linkedin"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-twitter"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-facebook"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-instagram"></i></a> </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p>&copy; 2025 Nutech Contracts Pvt. Ltd. All Rights Reserved.</p>
+</div>
+<script src="./sidebar.js"></script>
+<!-- Footer End Here -->
+    <!-- footer Section End -->
+<script>
+      const draw = SVG().addTo("#drawing").size(700, 700);
+      const centerX = 350;
+      const centerY = 350;
+      const radius = 200;
+
+      const centerImg = document.getElementById("centerImg");
+      const descriptionBox = document.getElementById("descriptionBox");
+      const heading = document.getElementById("head-desc");
+
+      const data = [
+        {
+          head: "2007",
+          desc: "Company founded in 1900",
+          img: "./gallery/services-cards/card-1-img.png",
+        },
+        {
+          head: "2010",
+          desc: "Expanded to international markets in 1910",
+          img: "./gallery/services-cards/card-2-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Launched first major product in 1920",
+          img: "./gallery/services-cards/card-3-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Opened new headquarters in 1930",
+          img: "./gallery/services-cards/card-4-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Celebrated 40th anniversary in 1940",
+          img: "./gallery/services-cards/card-1-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Introduced new technology in 1950",
+          img: "./gallery/services-cards/card-2-img.png",
+        },
+
+        {
+          head: "2011",
+          desc: "Won industry award in 1960",
+          img: "./gallery/services-cards/card-3-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Celebrated 70 years in 1970",
+          img: "./gallery/services-cards/card-4-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Launched new eco-friendly product line in 1980",
+          img: "./gallery/services-cards/card-1-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Expanded to 50 countries in 1990",
+          img: "./gallery/services-cards/card-2-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Celebrated 100 years in 2000",
+          img: "./gallery/services-cards/card-3-img.png",
+        },
+        {
+          head: "2011",
+          desc: "Launched major campaign in 2010",
+          img: "./gallery/services-cards/card-4-img.png",
+        },
+      ];
+
+      data.forEach((d, i) => {
+        const angle = i * 30 - 90;
+        const radians = angle * (Math.PI / 180);
+        const x = centerX + (radius + 10) * Math.cos(radians);
+        const y = centerY + (radius + 10) * Math.sin(radians);
+
+        const lineStartX = centerX + (radius - 15) * Math.cos(radians);
+        const lineStartY = centerY + (radius - 15) * Math.sin(radians);
+
+        draw
+          .line(lineStartX, lineStartY, x, y)
+          .stroke({ color: "grey", width: 10 })
+          .addClass("stroke-line")
+          .on("mouseover", () => {
+            centerImg.style.backgroundImage = `url(${d.img})`;
+            // descriptionBox.innerHTML = <h1>d.head </h1>;
+            descriptionBox.innerHTML = d.desc;
+            heading.innerHTML = d.head;
+            centerImg.style.transform = "scale(1.1)";
+            descriptionBox.style.opacity = "1";
+          })
+          .on("mouseout", () => {
+            centerImg.style.transform = "scale(1)";
+            descriptionBox.style.opacity = "0.5";
+          });
+      });
+
+      centerImg.style.backgroundImage =
+        "url(./gallery/services-cards/card-1-img.png)";
+      descriptionBox.innerHTML = "Company founded in 1900";
+    </script>
+</body>
+</html>

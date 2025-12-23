@@ -1,0 +1,302 @@
+body {
+  background-color: #f4f4f4;
+}
+
+.all-jobs {
+  margin-top: 60px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  /* margin: 0; */
+  padding: 0;
+  background-color: #f4f4f4;
+  height: 100%;
+
+  /* position: fixed; */
+}
+.sidebar {
+  width: 30%;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  border-radius: 10px;
+  /* border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px; */
+  position: relative;
+  /* overflow-y: auto; */
+  /* width: 30%;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto; */
+}
+.sidebar h3 {
+  color: #d32f2f;
+  margin-bottom: 20px;
+  font-size: 23px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-bottom: 3px solid #d32f2f;
+  padding-bottom: 10px;
+  width: 100%;
+}
+.location-group {
+  margin-bottom: 20px;
+  width: 100%;
+}
+.location-group label {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  /* margin-bottom: 10px; */
+  color: #333;
+}
+.checkbox-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.checkbox-container div {
+  display: flex;
+  align-items: center;
+}
+.checkbox-container input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+.checkbox-container label {
+  font-size: 16px;
+  cursor: pointer;
+}
+/* .job-listings {
+  width: 70%;
+  padding: 40px;
+} */
+.job-listings {
+  width: 100%;
+  overflow-x: hidden !important;
+  /* margin-left: 30%; */
+  /* padding: 40px; */
+  padding-top: 0px;
+  overflow-y: auto;
+  margin-left: 40px;
+  /* height: 100vh; */
+}
+
+.job-listings h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 700;
+}
+.job {
+  /* display: flex; */
+  align-items: center;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+.job:hover {
+  transform: scale(1.02);
+}
+
+.sidebar {
+  width: 30%;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+  height: 330px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+/* .job-listings {
+  width: 70%;
+  padding: 40px;
+  overflow-y: auto;
+} */
+
+.job:hover {
+  transform: scale(1.02);
+}
+.job-icon {
+  font-size: 40px;
+  margin-right: 15px;
+  color: #d32f2f;
+}
+
+.job-icons-outer {
+  margin: 8px 0;
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: ; */
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.job-icons-outer p {
+  margin-top: 0px;
+}
+
+.job-icons-outer p,
+.job-description {
+  font-size: 15px;
+  color: grey;
+  margin-bottom: 0px;
+  margin-left: 5px;
+}
+.job-icons-outer p span,
+.job-description span {
+  margin-left: 3px;
+}
+.job-details {
+  flex-grow: 1;
+}
+
+.job-details h4 {
+  font-size: 22px;
+}
+.apply-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #d32f2f;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 15px;
+  margin-top: 0.8rem;
+}
+.apply-btn:hover {
+  background: #b71c1c;
+}
+
+.apply-btn a {
+  color: white;
+  text-decoration: none;
+}
+
+.apply-btn a:visited {
+  color: white;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e01f22;
+  background-color: transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+  background-color: #e01f22;
+}
+
+input[type="checkbox"]::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M20.285 6.285L9 17.57l-5.285-5.285L2 14.001 9 21l12-12z"/></svg>');
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: none;
+}
+
+input[type="checkbox"]:checked::after {
+  display: block;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: grey; /* Grey track */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e01f22; /* Red scrollbar */
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e01f22; /* Slightly darker red on hover for effect */
+}
+
+.all-jobs-container {
+  background-color: #f4f4f4 !important;
+}
+
+/* ---------------------------------------- Responsive -------------------------------------------------- */
+
+@media (max-width: 992px) {
+  .mobile-select {
+    display: block !important;
+    margin-bottom: 20px;
+  }
+
+  .mobile-select-wrapper {
+    display: block !important;
+  }
+
+  .all-jobs {
+    flex-direction: column;
+  }
+
+  .job-listings {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .sidebar {
+    display: none;
+  }
+}
+
+.mobile-select-wrapper {
+  display: none;
+  margin-bottom: 20px;
+}
+
+.mobile-select {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  color: #333;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10' viewBox='0 0 24 24'%3E%3Cpath fill='%23333' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.mobile-select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}

@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">	
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Nutech Contracts | MEP Services | Electrical Services | Interior Fitouts | Clean Room </title>
+<!-- favicon here  -->
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"/><!-- fontawesome icons --> 
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+<!-- index.css -->
+<link rel="stylesheet" href="./css/index.css" />
+<!-- Roboto -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+<!-- Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2? family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+<!-- odometer  -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css"/>
+
+<!-- bebase bueue -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+
+<!-- glide for logos -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+<!-- Glide.js CSS --> <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<!-- about css -->
+
+<link rel="stylesheet" href="./css/about.css" />
+<link rel="stylesheet" href="./css/contact.css" />
+<style>
+nav.cust-navbar.navbar.home-navbar {
+    background-color: #0000 !important;
+}
+nav.cust-navbar.navbar.home-navbar.scrolled {
+    background-color: black !important;
+    transition: background-color 0.3s ease-in-out;
+}
+
+@media (max-width: 1200px) {
+nav.cust-navbar.navbar.home-navbar {
+    background-color: #000 !important;
+}
+.glide__slide, .glide__slide--clone {
+    flex: 0 0 auto;
+    width: 120px; /* or use percentage if you're inside a grid */
+    box-sizing: border-box;
+}
+}
+
+@media (max-width: 992px) {
+.glide__slide, .glide__slide--clone {
+    width: 100px; /* Adjust width for smaller screens */
+}
+}
+.swiper-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.btn-home-see-more {
+    background-color: red !important;
+    color: white;
+}
+.btn-home-see-more:hover {
+    background-color: red !important;
+    color: white;
+}
+.glide__slide, .glide__slide--clone {
+    flex: 0 0 auto;
+    width: 200px; /* or use percentage if you're inside a grid */
+    box-sizing: border-box;
+}
+.glide__slides {
+    display: flex;
+    gap: 10px;
+}
+.logo-slider {
+    overflow: hidden;
+    max-width: 100%;
+}
+.glide__slide img {
+    width: 100%;
+    height: auto;
+}
+</style>
+</head>
+<body>
+<!--Header navbar Start--> 
+<!-- Top Bar -->
+<div class="nutech-navbar-wrapper">
+  <div class="container">
+    <div class="nutech-navbar">
+      <div class="nutech-logo"><a href="./index.html"><img src="./gallery/logos/nav-logo.png" alt="" srcset=""></a></div>
+      <div class="nutech-menu-toggle" id="nutechToggleBtn"> <i class="fas fa-bars" id="nutechToggleIcon"></i> </div>
+    </div>
+  </div>
+  
+  <!-- Overlay -->
+  <div class="nutech-overlay" id="nutechOverlay"></div>
+  
+  <!-- Sidebar -->
+  <div class="nutech-sidebar" id="nutechSidebar"> 
+    <!-- Main Menu -->
+    <ul class="nutech-menu visible" id="nutechMainMenu">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./solutions.html">Solutions</a></li>
+      <li id="nutechOpenServices"> Sectors <i class="fas fa-angle-right"></i> </li>
+      <li><a href="./projects111.html">Projects</a></li>
+      <li><a href="./careers.html">Careers</a></li>
+      <li id="nutechOpenProjects"> Contact <i class="fas fa-angle-right"></i> </li>
+    </ul>
+    
+    <!-- Services Submenu -->
+    <ul class="nutech-submenu" id="nutechServicesSubmenu">
+      <li class="nutech-back" id="nutechBackFromServices"> <i class="fas fa-angle-left"></i> Back </li> <li> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"  alt="Infrastructure "/>  <h6>Infrastructure</h6>  </a> </li>
+      <li> <a href="./interior-fit-outs.html"> <img src="./gallery/homeVideos/interior-fitouts.png"  alt="Infrastructure "/>
+        <h6>Interior Fitouts</h6>
+        </a> </li>
+      <li> <a href="./data-center.html"> <img src="./gallery/homeVideos/data-center.png"  alt="Infrastructure "/>
+        <h6>Data Center</h6>
+        </a> </li>
+      <li> <a href="./renewable-energy.html"> <img src="./gallery/homeVideos/renewable-energy.png"  alt="Infrastructure "/>
+        <h6>Renewable Energy</h6>
+        </a> </li>
+      <li> <a href="./transmission-distribution.html"> <img src="./gallery/homeVideos/tranmission-distribution.png"  alt="Infrastructure "/>
+        <h6>Transmission & Distribution</h6>
+        </a> </li>
+      <li> <a href="./cleaning-room.html"> <img src="./gallery/homeVideos/clean-room.png"  alt="Infrastructure "/>
+        <h6>Clean Rooms</h6>
+        </a> </li>
+    </ul>
+    
+    <!-- Projects Submenu -->
+    <ul class="nutech-submenu" id="nutechProjectsSubmenu">
+      <li class="nutech-back" id="nutechBackFromProjects"> <i class="fas fa-angle-left"></i> Back </li>
+      <li> <a href="./contact.php">Contact Us</a></li>
+      <li><a href="./vendor-registration.php">Vendor Registration</a></li>
+    </ul>
+  </div>
+</div>
+	
+<nav class="navbar navbar-expand-xl navbar-light cust-navbar home-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a> 
+    <!--    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"></span> </button> -->
+    <button
+        id="hamburger-outer"
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+    <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item active1"> <a class="nav-link active" href="./index.html">Home</a> </li>
+        <li class="nav-item"><a class="nav-link" href="./about.html">About </a></li> 
+        <li class="nav-item active1"> <a class="nav-link active" href="./solutions.html">Solutions</a> </li>
+        <li class="nav-item cust-dropdown" id="drop-1"> <a class="nav-link" href="#">Sectors<i class="fas fa-chevron-down"></i></a><!-- mega dropdown section -->
+          <div class="mega-dropdown">
+            <div class="container">
+              <div class="row">
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./infrastructure.html"> <img src="./bg-img2.jpg" />    
+                    <h4>Infrastructure</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./interior-fit-outs.html"> <img
+                          src="./gallery/homeVideos/interior-fitouts.png"
+                          alt="Interior fit outs"/>
+                    <h4>Interior Fit Outs</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./data-center.html"> <img
+                          src="./gallery/homeVideos/data-center.png"
+                          alt="Data Center"/>
+                    <h4>Data Center</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./renewable-energy.html"
+                        ><img
+                          src="./gallery/homeVideos/renewable-energy.png"
+                          alt="Renewable Energy"/>
+                    <h4>Renewable Energy</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./transmission-distribution.html"> <img
+                          src="./gallery/homeVideos/tranmission-distribution.png"
+                          alt="Transmission & Distribution"/>
+                    <h4>Transmission & Distribution</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./cleaning-room.html"> <img
+                          src="./gallery/homeVideos/clean-room.png"
+                          alt="Cleaning Room"/>
+                    <h4>Clean Room</h4>
+                    </a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"> <a class="nav-link" href="./projects111.html">Projects </a> </li>
+        <li class="nav-item"><a class="nav-link" href="./csr-initiatives.html">CSR Initiatives</a></li>
+        <!-- <li class="nav-item"> <a class="nav-link" href="./press-release.html">Press Release </a> </li>-->
+        
+        <li class="nav-item"><a class="nav-link" href="./careers.html">Careers</a></li>
+        <!--<li class="nav-item"> <a class="nav-link" href="./careers.html">Career </a> </li>-->
+        <li class="nav-item dropdown-top-heading"  id="drop-2"> <a class="nav-link" href="#"> Contact <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul>
+                <li><a href="contact.php">Contact</a></li>
+                <li> <a href="vendor-registration.php">Vendor Registration</a> </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Header navbar End--> 
+
+<script>
+  window.addEventListener("scroll", function () {
+    let navbar = document.querySelector(".cust-navbar");
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+<div class="hero-videos-wrapper container-hero-body">
+  <div class="video-container container-hero">
+    <video class="video-bg" autoplay muted loop playsinline  preload="auto">
+      <source
+        src="./gallery/homeVideos/infrastructure.mp4"
+        type="video/mp4"/>
+      Your browser does not support the video tag. </video>
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="hero-title">Infrastructure</h1>
+      <a href="infrastructure.html">
+      <button class="primary-button">Explore</button>
+      </a> </div>
+  </div>
+  <div class="video-container container-hero">
+    <video class="video-bg" autoplay muted loop playsinline  preload="auto">
+      <source
+        src="./gallery/homeVideos/interior-fitouts2.mp4"
+        type="video/mp4"/>
+      Your browser does not support the video tag. </video>
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="hero-title">Interior Fit Outs</h1>
+      <a href="interior-fit-outs.html">
+      <button class="primary-button">Explore</button>
+      </a> </div>
+  </div>
+  <div class="video-container container-hero">
+    <video class="video-bg" autoplay muted loop playsinline  preload="auto">
+      <source src="./gallery/homeVideos/datacenter.mp4" type="video/mp4" />
+      Your browser does not support the video tag. </video>
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="hero-title">Data Center</h1>
+      <a href="./data-center.html">
+      <button class="primary-button">Explore</button>
+      </a> </div>
+  </div>
+  <div class="video-container container-hero">
+    <video class="video-bg" autoplay muted loop playsinline  preload="auto">
+      <source
+        src="./gallery/homeVideos/solarpanel-video.mp4"
+        type="video/mp4"/>
+      Your browser does not support the video tag. </video>
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="hero-title">Renewable Energy</h1>
+      <a href="renewable-energy.html">
+      <button class="primary-button">Explore</button>
+      </a> </div>
+  </div>
+  <div class="video-container container-hero">
+    <video class="video-bg" autoplay muted loop playsinline preload="auto">
+      <source
+        src="./gallery/homeVideos/transmission2.mp4"
+        type="video/mp4"/>
+      Your browser does not support the video tag. </video>
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="hero-title">Transmission & Distribution</h1>
+      <a href="./transmission-distribution.html">
+      <button class="primary-button">Explore</button>
+      </a> </div>
+  </div>
+  <div class="video-container container-hero">
+    <video class="video-bg" autoplay muted loop playsinline preload="auto">
+      <source src="./gallery/homeVideos/clean-rooms.mp4" type="video/mp4" />
+      Your browser does not support the video tag. </video>
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="hero-title">Clean Room</h1>
+      <a href="./cleaning-room.html">
+      <button class="primary-button">Explore</button>
+      </a> </div>
+  </div>
+</div>
+
+<!-- Section-2  -->
+<section class="section-2">
+  <div class="container">
+    <div class="title-container">
+      <div class="small-text">Our Services</div>
+      <div class="main-title">Explore Our Expertise</div>
+    </div>
+    <div class="row">
+      <div class="services-col col-xs-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+        <div class="services-card"> <img src="./gallery/services-cards/card-1-img.png" alt="Sample Image"/>
+          <div class="overlay">
+            <p class="title"> <i class="fas fa-bolt icon-1"></i> &nbsp; Electrical <i class="fas fa-arrow-right icon"></i> </p>
+          </div>
+        </div>
+      </div>
+      <div class="services-col col-xs-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+        <div class="services-card"> <img src="./gallery/services-cards/card-2-img.png" alt="Sample Image"/>
+          <div class="overlay">
+            <p class="title"> <i class="fas fa-cogs icon-1"></i> &nbsp; HVAC & Mechanical <i class="fas fa-arrow-right icon"></i> </p>
+          </div>
+        </div>
+      </div>
+      <div class="services-col col-xs-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+        <div class="services-card"> <img src="./gallery/services-cards/card-3-img.png" alt="Sample Image"/>
+          <div class="overlay">
+            <p class="title"> <i class="fas fa-fire-extinguisher icon-1"></i>&nbsp; Plumbing
+              & Firefighting<i class="fas fa-arrow-right icon"></i> </p>
+          </div>
+        </div>
+      </div>
+      <div class="services-col col-xs-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+        <div class="services-card"> <img  src="./gallery/services-cards/elv.jpg" alt="ELV & IBMS "/>
+          <div class="overlay">
+            <p class="title"> <i class="fas fa-network-wired icon-1"></i> &nbsp; ELV & IBMS <i class="fas fa-building icon"></i> </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Section-2  --> 
+
+<!-- section-3 -->
+<section class="section-3">
+  <div class="container">
+    <div class="title-container">
+      <div class="small-text">About</div>
+      <div class="main-title">Powering Innovation</div>
+    </div>
+    <div class="row">
+      <div class="col-md-12 col-sm-12 col-xs-12 col-lg-6 col-xl-6">
+        <p> <strong> About Nutech Contracts Private Limited (NCPL) </strong> <br />
+          Established in 2007, Nutech Contracts Private Limited (NCPL) is a
+          premier general contracting company based in India. We specialize
+          in providing comprehensive 360° project solutions, offering a full
+          range of MEP (Mechanical, Electrical, and Plumbing) as well as
+          Civil and Interior services for both multinational corporations
+          and domestic clients. Known for our unwavering commitment to
+          quality, safety, and timely project delivery, NCPL has earned a
+          strong reputation across diverse industries. <a class="about-para-link" href="./about.html">Read More</a> </p>
+        <div class="odometer-container">
+          <div class="odometer-outer">
+            <div class="odometer" id="odometer">0</div>
+            <span>+</span> <br />
+            <p>Years of experience</p>
+          </div>
+          <div class="odometer-outer">
+            <div class="odometer" id="odometer2">0</div>
+            <span>+</span>
+            <p>Projects Completed</p>
+          </div>
+          <div class="odometer-outer">
+            <div class="odometer" id="odometer3">0</div>
+            <span>+</span>
+            <p>Ongoing Projects</p>
+          </div>
+          <div class="odometer-outer">
+            <div class="odometer" id="odometer4">0</div>
+            <span>+</span>
+            <p>Clients</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-12 col-sm-12 col-xs-12 col-lg-6 col-xl-6 section-3-2">
+        <div class="img-overlap-container"> <img src="./gallery/about-section.jpg" alt="" /> </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- section-3 --> 
+
+<!-- section-5 -->
+<section class="section-5 white">
+  <div class="container">
+    <div class="title-container">
+      <div class="small-text">Projects</div>
+      <div class="main-title">Making Ideas Happen</div>
+    </div>
+    <div class="row projects-row">
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-2">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>Microsoft</h4>
+            <p>Hyderabad, Telangana</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-tcsOlympus">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>TCS Olympus</h4>
+            <p>Mumbai, Maharashtra</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-haierPhase2">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>Haier Phase-2</h4>
+            <p>Greater Noida, UP
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-parliament">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>New Parliament Building </h4>
+            <p>Greater Delhi
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-metlife">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>Met Life</h4>
+            <p>Noida, UP</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-1">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>American Express </h4>
+            <p>Noida, UP</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="#">
+        <div class="project-card project-card-vrpl d-none">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>VRPL</h4>
+            <p>Hosur, TN</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="haier-phase-1.html">
+        <div class="project-card project-card-barclays d-none">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>Barclays</h4>
+            <p>Noida, UP</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-project"> <a href="hdfc-bank.html">
+        <div class="project-card project-card-cadence d-none">
+          <div class="project-card-content">
+            <div class="mini-square"></div>
+            <h4>Cadence</h4>
+            <p>Noida, UP</p>
+            <div class="arrow-container"> <i class="fas fa-arrow-right arrow"></i> </div>
+          </div>
+        </div>
+        </a> </div>
+    </div>
+    <div class="text-center mt-3">
+      <button id="toggleCards" class="btn btn-home-see-more">See More</button>
+    </div>
+  </div>
+</section>
+<style>
+  .col-project a {
+  text-decoration: none;  /* Removes the blue underline */
+  color: inherit; /* Keeps the text color the same */
+  display: block; /* Ensures the entire card is clickable */
+}
+</style>
+
+<!-- section-5 --> 
+
+<!-- section 7 -->
+
+<section class="section-7">
+  <div class="container">
+    <div class="title-container">
+      <div class="small-text">our clients</div>
+      <div class="main-title">Brands That Believe in Us</div>
+    </div>
+    <div class="row swiper-slider"> 
+      <!-- Swiper -->
+      
+      <div class="swiper-pagination"></div>
+    </div>
+    
+    <!-- logos --> 
+    
+    <!-- Glide CSS --> 
+    
+    <!-- Logo Slider -->
+    <div class="container">
+      <div class="glide logo-slider">
+        <div class="glide__track" data-glide-el="track">
+          <ul class="glide__slides">
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/icon-1-google.png" alt="Google" /></a></li>
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/icon-2-amazon.png" alt="Amazon" /></a></li>
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/logo-3-nvidia.png" alt="NVIDIA" /></a></li>
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/icon-4-barclay.png" alt="Barclay" /></a></li>
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/icon-5-microsoft.png" alt="Microsoft" /></a></li>
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/icon-6-pvr.png" alt="PVR" /></a></li>
+            <li class="glide__slide"><a href="client.html"><img src="./gallery/logos/icon-7-tcs.png" alt="TCS" /></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- section 7 --> 
+
+<!-- map -->
+<section class="section-8 map-section">
+  <div class="container">
+    <div class="title-container">
+      <div class="small-text">Office Locations</div>
+      <div class="main-title">Our offices across India</div>
+    </div>
+  </div>
+  <div id="map"> </div>
+</section>
+
+<!-- map --> 
+
+<!-- up arrow -->
+<button id="scrollTopBtn" onclick="scrollToTop()"> <i class="fas fa-chevron-up"></i> 
+<!-- FontAwesome icon --> 
+</button>
+
+<!-- up arrow --> 
+
+
+<!-- Footer Start Here -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 company-description">
+        <h4>Nutech</h4>
+        <p>Nutech delivers innovative, sustainable solutions in Interior Fit-outs, Renewable Energy, Data Centers, Clean Rooms, and Transmission & Distribution. We specialize in providing comprehensive 360° project solutions, offering a full range of MEP (Mechanical, Electrical, and Plumbing) as well as Civil and Interior services for both multinational corporations and domestics.</p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-4 col-xl-4 contact">
+        <!-- <h4>Address</h4> -->
+         
+        <p><b>Head Office</b></p>
+        <p class="footer-adresses-block">  <span><i class="fas fa-map-marker-alt"></i></span> <span>Plot-56, Pocket-1, Jasola Vihar, New Delhi - 110025 </span> </p>     
+       
+       <p><b>Branch Office</b></p>
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Shop No 87, S No 9/2, J J Chambers, Yerwada, Pune, Maharashtra, 411006 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>First Floor, 1-87/12, Rai Durg Shaikpet, Hyderabad, Telangana, 500008 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Unit No 204, 2nd Floor, Sofia Choice, St Mark Road, Bangalore-560001.  </span> </p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-2 col-xl-2 quick-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="csr-initiatives.html">CSR Initiatives</a></li><!--  <li><a href="press-release.html">Press Release</a></li>-->
+          <li><a href="solutions.html">Solutions</a></li>
+		  <li><a href="projects.html">Projects</a></li>
+			<li><a href="careers.html">Career</a></li>
+          <li><a href="clients.html">Our Clients</a></li>
+          <li><a href="contact.php">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 follow">
+        <h4>Contact Us</h4>
+         <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-98100 45028</span></p>
+           <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-81308 02381</span></p>
+        <p><i class="fas fa-envelope"></i> <span>info@nutechcontracts.com </span></p>
+        <br><h4>Follow Us at</h4>
+	<ul class="social-icons">
+          <li> <a href="#"><i class="fab fa-linkedin"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-twitter"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-facebook"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-instagram"></i></a> </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p>&copy; 2025 Nutech Contracts Pvt. Ltd. All Rights Reserved.</p>
+</div>
+<script src="./sidebar.js"></script>
+<!-- Footer End Here -->
+	
+<script>
+  const toggleBtn = document.getElementById("toggleCards");
+  const allCards = document.querySelectorAll(".project-card");
+  let expanded = false;
+
+  function toggleCards() {
+    allCards.forEach((card, index) => {
+      if (index >= 6) {
+        card.classList.toggle("d-none");
+        console.log(card.classList);
+      }
+    });
+
+    expanded = !expanded;
+    toggleBtn.textContent = expanded ? "See Less" : "See More";
+  }
+
+  toggleBtn.addEventListener("click", toggleCards);
+</script> 
+
+<!-- footer --> 
+<script src="./sidebar.js"></script> 
+
+<!-- Glide JS --> 
+<script src="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/glide.min.js"></script> 
+<script src="https://cdnh.jsdelivr.net/npm/@glidejs/glide"></script> 
+<script>
+  // new Glide('.logo-slider', {
+  //   type: 'carousel',
+  //   autoplay: 2000,
+  //   hoverpause: true,
+  //   perView: 4,
+  //   breakpoints: {
+  //     1024: { perView: 4 },
+  //     768: { perView: 4 },
+  //     480: { perView: 3 }
+  //   }
+  // }).mount();
+
+
+  new Glide('.logo-slider', {
+  type: 'carousel',     // Enables looping
+  startAt: 0,           // Start from the first slide
+  perView: 5,           // Show 5 items
+  gap: 10,              // Adjust spacing between items (in px)
+  autoplay: 2000,       // Auto-slide every 2 seconds
+  hoverpause: true,     // Pause when mouse hovers
+  rewind: false,        // Don't use rewind (looping already enabled)
+  breakpoints: {
+    1024: { perView: 5 },
+    768: { perView: 4 },
+    480: { perView: 3 }
+  }
+}).mount();
+</script> 
+<script>
+  const videos = document.querySelectorAll("video");
+
+  function startVideosSmoothly() {
+    videos.forEach((video, index) => {
+      setTimeout(() => {
+        try {
+          video.load();
+          video.play().catch(() => {});
+        } catch (e) {}
+      }, index * 200); // staggered start to reduce load
+    });
+  }
+
+  function keepVideosAlive() {
+    videos.forEach(video => {
+      if (
+        video.readyState >= 2 &&
+        (video.paused || video.ended || video.currentTime === 0)
+      ) {
+        video.play().catch(() => {});
+      }
+    });
+    requestAnimationFrame(keepVideosAlive);
+  }
+
+  // Start everything
+  startVideosSmoothly();
+  requestAnimationFrame(keepVideosAlive);
+
+  // Resume after tab or lock/unlock
+  window.addEventListener("focus", startVideosSmoothly);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) startVideosSmoothly();
+  });
+</script> 
+<script>
+    window.addEventListener("scroll", function () {
+            const navbar = document.querySelector(".navbar");
+            if (window.scrollY > 50) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
+            }
+        });
+</script> 
+<script>
+// Show button when scrolling down
+window.onscroll = function () {
+    let btn = document.getElementById("scrollTopBtn");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+// Smooth scroll to top function
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script> 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script> 
+<script>
+  var map = L.map("map").setView([20.5937, 78.9629], 5); // Center of India
+
+  L.tileLayer(
+    "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+    {
+      attribution: "&copy; <a href='https://carto.com/'>CartoDB</a>",
+    }
+  ).addTo(map);
+
+  // Custom red icon
+  var redIcon = L.icon({
+    iconUrl:
+      "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png",
+    iconSize: [25, 41],
+    iconAnchor: [12, 41],
+    popupAnchor: [1, -34],
+    shadowUrl:
+      "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.3.1/images/marker-shadow.png",
+    shadowSize: [41, 41],
+  });
+
+  // Locations
+  var locations = [
+    { name: "Delhi", coords: [28.7041, 77.1025] },
+    { name: "Bangalore", coords: [12.9716, 77.5946] },
+    { name: "Hyderabad", coords: [17.385, 78.4867] },
+    { name: "Mumbai", coords: [19.076, 72.8777] },
+    { name: "Chennai", coords: [13.0827, 80.2707] }, // Added Chennai
+  ];
+
+  // Add markers
+  locations.forEach(function (location) {
+    L.marker(location.coords, { icon: redIcon })
+      .addTo(map)
+      .bindPopup("<b>" + location.name + "</b>");
+  });
+</script>    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script> 
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script> 
+<script>
+      // script.js
+      /*
+      document.addEventListener("DOMContentLoaded", () => {
+        const dropdown = document.querySelector(".cust-dropdown");
+        const dropdownTitle = document.querySelector(".dropdown-title");
+        const megaDropdown = document.querySelector(".mega-dropdown");
+
+        let timeout; // Timeout variable for delay handling
+
+        // Show dropdown with delay
+        const showDropdown = () => {
+          clearTimeout(timeout); // Clear any previous hiding timeout
+          megaDropdown.style.display = "flex";
+          dropdownTitle.classList.add("active");
+        };
+
+        // Hide dropdown with delay
+        const hideDropdown = () => {
+          timeout = setTimeout(() => {
+            megaDropdown.style.display = "none";
+            dropdownTitle.classList.remove("active");
+          }, 500); // Delay hiding by 200ms
+        };
+
+        // Add event listeners
+        dropdown.addEventListener("mouseenter", showDropdown);
+        dropdown.addEventListener("mouseleave", hideDropdown);
+        megaDropdown.addEventListener("mouseenter", showDropdown);
+        megaDropdown.addEventListener("mouseleave", hideDropdown);
+      });*/
+
+      // ------------------------------------ Odometer ------------------------------------
+
+      // Odometer Elements
+      const odometerElement = document.getElementById("odometer");
+      const odometerElement2 = document.getElementById("odometer2");
+      const odometerElement3 = document.getElementById("odometer3");
+      const odometerElement4 = document.getElementById("odometer4");
+
+      // Intersection Observer API
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              // Start Odometer Animations when the section is visible
+              odometerElement.innerHTML = 17; // Replace with your target number
+              odometerElement2.innerHTML = 200;
+              odometerElement3.innerHTML = 20;
+              odometerElement4.innerHTML = 200;
+
+              // Unobserve the elements once animation is triggered to prevent repetition
+              observer.unobserve(odometerElement);
+              observer.unobserve(odometerElement2);
+              observer.unobserve(odometerElement3);
+              observer.unobserve(odometerElement4);
+            }
+          });
+        },
+        { threshold: 0.5 } // Trigger when 50% of the element is visible
+      );
+
+      // Observe Odometer Elements
+      observer.observe(odometerElement);
+      observer.observe(odometerElement2);
+      observer.observe(odometerElement3);
+      observer.observe(odometerElement4);
+
+      // ------------------------------------ Odometer ------------------------------------
+
+      // -------------------------- swiper -------------------------------------------------
+
+      const swiper = new Swiper(".swiper", {
+        loop: true,
+        autoplay: {
+          delay: 4000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+
+//     var swiper2 = new Swiper(".logo-slider", {
+//   slidesPerView: 6,
+//   spaceBetween: 30,
+//   loop: true,
+//   centeredSlides: true, // ✅ THIS IS THE KEY OPTION
+//   autoplay: {
+//     delay: 2500,
+//     disableOnInteraction: false,
+//   },
+//   breakpoints: {
+//     300: {
+//       slidesPerView: 2,
+//       spaceBetween: 10,
+//       centeredSlides: false,
+//     },
+//     400: {
+//       slidesPerView: 3,
+//       spaceBetween: 10,
+//       centeredSlides: false,
+//     },
+//     500: {
+//       slidesPerView: 3,
+//       spaceBetween: 10,
+//       centeredSlides: false,
+//     },
+//     600: {
+//       slidesPerView: 3,
+//       spaceBetween: 10,
+//       centeredSlides: false,
+//     },
+//     640: {
+//       slidesPerView: 4,
+//       spaceBetween: 20,
+//       centeredSlides: false,
+//     },
+//     768: {
+//       slidesPerView: 4,
+//       spaceBetween: 20,
+//       centeredSlides: false,
+//     },
+//     1024: {
+//       slidesPerView: 6,
+//       spaceBetween: 20,
+//       centeredSlides: false, 
+//     },
+//   },
+// });
+
+
+      // navbar 
+    
+      const swiperLogo = new Swiper('.logo-slider', {
+    loop: true,
+    spaceBetween: 30,
+    slidesPerView: 2,
+    autoplay: {
+      delay: 2000,
+      disableOnInteraction: false,
+    },
+    breakpoints: {
+      640: {
+        slidesPerView: 3,
+      },
+      768: {
+        slidesPerView: 4,
+      },
+      1024: {
+        slidesPerView: 5,
+      },
+    },
+  });
+
+
+    
+      const hamburger = document.getElementById("hamburger");
+      const outer = document.getElementById("hamburger-outer");
+      const dropOne = document.getElementById("drop-1");
+      const dropTwo = document.getElementById("drop-2");
+
+      // hamburger.addEventListener("click", () => {
+      //   hamburger.classList.toggle("active");
+      // });
+
+     outer.addEventListener("click", () => {
+      console.log("clicked")
+        hamburger.classList.toggle("active");
+      });
+
+
+      dropOne.addEventListener("click", () => {
+        console.log("clicked")
+       dropOne.classList.toggle("active-1");
+      });
+
+      dropTwo.addEventListener("click", () => {
+        console.log("clicked")
+        dropTwo.classList.toggle("active-2");
+      });
+
+
+      function setNavbarMaxHeight() {
+  const navbar = document.querySelector('.cust-navbar .navbar-collapse');
+  if (!navbar) {
+    console.warn('Navbar not found');
+    return;
+  }
+
+  if (window.innerWidth < 1200) {
+    requestAnimationFrame(() => {
+      const viewportHeight = window.innerHeight;
+      const offsetTop = navbar.getBoundingClientRect().top;
+      const availableHeight = viewportHeight;
+
+      navbar.style.maxHeight = `${availableHeight - 90}px`;
+      navbar.style.overflowY = 'auto'; // Ensure scroll is active
+    });
+  } else {
+    // Optional: Reset styles when screen is wider
+    navbar.style.maxHeight = '';
+    navbar.style.overflowY = '';
+  }
+}
+
+// Run on load
+window.addEventListener('load', () => {
+  setTimeout(setNavbarMaxHeight, 100);
+});
+
+// Run on resize
+window.addEventListener('resize', setNavbarMaxHeight);
+
+// Run after toggle
+document.addEventListener('click', (e) => {
+  if (e.target.matches('[data-bs-toggle="collapse"]')) {
+    setTimeout(setNavbarMaxHeight, 300);
+  }
+});
+
+
+
+    </script> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/odometer.min.js"></script>
+</body>
+</lang>
+</html>

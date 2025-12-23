@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Nutech Contracts | MEP Services | Electrical Services | Interior Fitouts | Clean Room </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"/>
+
+    <!-- fontawesome icons -->
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+
+    <!-- index.css -->
+
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/projects.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+
+    <!-- Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"/>
+
+    <!-- odometer  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css"/>
+
+    <!-- bebase bueue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+
+    <!-- slider -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+
+  </head>
+
+  <style>
+    .popup-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 999;
+      overflow-x: hidden;
+    }
+    .popup {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+      z-index: 1000;
+      height: 500px;
+      text-align: center;
+      transform: display ease-in-out 0.3s;
+      padding-bottom: 40px;
+      /* overflow-y: auto; */
+    }
+    .popup img {
+      width: 90%;
+      height: 60%;
+      max-height: 600px;
+      border-radius: 5px;
+      
+    }
+
+    .popup h5 {
+      margin-top: 20px;
+    }
+    .popup p {
+      /* margin-top: 40px; */
+      margin-bottom: 0px;
+      font-size: 1.2rem;
+      color: #333;
+    }
+    .popup-close {
+      margin-right: 10px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      /* color: red; */
+      text-align: right;
+      font-size: 2rem;
+      background-color: none;
+    }
+
+    .popup-close button {
+      background-color: none;
+    }
+
+       label {
+      font-size: 18px;
+      font-weight: 600;
+      color: #e01f22;
+      margin-right: 10px;
+    }
+
+    .dropdown-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    select.zone-dropdown {
+        font-family:"Poppins", sans-serif;
+      border: none;
+      border-bottom: 2px solid #e01f22;
+      font-size: 16px;
+      padding: 6px 30px 6px 10px;
+      background: transparent;
+      color: #e01f22;
+      font-weight: 500;
+      cursor: pointer;
+      transition: color 0.3s, border-color 0.3s;
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+    }
+
+    select.zone-dropdown:hover {
+      color: #e01f22;
+    }
+
+    select.zone-dropdown:focus {
+      outline: none;
+      border-color: #e01f22;
+    }
+
+    select.zone-dropdown option {
+      color: #e01f22;
+      background-color: #fff;
+    }
+
+    /* Custom down arrow */
+    .dropdown-wrapper::after {
+      content: '▼';
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #e01f22;
+      pointer-events: none;
+      font-size: 12px;
+    }
+  </style>
+  <body>
+<!--Header navbar Start--> 
+<!-- Top Bar -->
+<div class="nutech-navbar-wrapper">
+  <div class="container">
+    <div class="nutech-navbar">
+      <div class="nutech-logo"><a href="./index.html"><img src="./gallery/logos/nav-logo.png" alt="" srcset=""></a></div>
+      <div class="nutech-menu-toggle" id="nutechToggleBtn"> <i class="fas fa-bars" id="nutechToggleIcon"></i> </div>
+    </div>
+  </div>
+  
+  <!-- Overlay -->
+  <div class="nutech-overlay" id="nutechOverlay"></div>
+  
+  <!-- Sidebar -->
+  <div class="nutech-sidebar" id="nutechSidebar"> 
+    <!-- Main Menu -->
+    <ul class="nutech-menu visible" id="nutechMainMenu">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./solutions.html">Solutions</a></li>
+      <li id="nutechOpenServices"> Sectors <i class="fas fa-angle-right"></i> </li>
+      <li><a href="./projects111.html">Projects</a></li>
+      <li><a href="./careers.html">Careers</a></li>
+      <li id="nutechOpenProjects"> Contact <i class="fas fa-angle-right"></i> </li>
+    </ul>
+    
+    <!-- Services Submenu -->
+    <ul class="nutech-submenu" id="nutechServicesSubmenu">
+      <li class="nutech-back" id="nutechBackFromServices"> <i class="fas fa-angle-left"></i> Back </li> <li> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"  alt="Infrastructure "/>  <h6>Infrastructure</h6>  </a> </li>
+      <li> <a href="./interior-fit-outs.html"> <img src="./gallery/homeVideos/interior-fitouts.png"  alt="Infrastructure "/>
+        <h6>Interior Fitouts</h6>
+        </a> </li>
+      <li> <a href="./data-center.html"> <img src="./gallery/homeVideos/data-center.png"  alt="Infrastructure "/>
+        <h6>Data Center</h6>
+        </a> </li>
+      <li> <a href="./renewable-energy.html"> <img src="./gallery/homeVideos/renewable-energy.png"  alt="Infrastructure "/>
+        <h6>Renewable Energy</h6>
+        </a> </li>
+      <li> <a href="./transmission-distribution.html"> <img src="./gallery/homeVideos/tranmission-distribution.png"  alt="Infrastructure "/>
+        <h6>Transmission & Distribution</h6>
+        </a> </li>
+      <li> <a href="./cleaning-room.html"> <img src="./gallery/homeVideos/clean-room.png"  alt="Infrastructure "/>
+        <h6>Clean Rooms</h6>
+        </a> </li>
+    </ul>
+    
+    <!-- Projects Submenu -->
+    <ul class="nutech-submenu" id="nutechProjectsSubmenu">
+      <li class="nutech-back" id="nutechBackFromProjects"> <i class="fas fa-angle-left"></i> Back </li>
+      <li> <a href="./contact.php">Contact Us</a></li>
+      <li><a href="./vendor-registration.php">Vendor Registration</a></li>
+    </ul>
+  </div>
+</div>
+	
+<nav class="navbar navbar-expand-xl navbar-light cust-navbar home-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a> 
+    <!--    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"></span> </button> -->
+    <button
+        id="hamburger-outer"
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+    <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item active1"> <a class="nav-link active" href="./index.html">Home</a> </li>
+        <li class="nav-item"><a class="nav-link" href="./about.html">About </a></li> 
+        <li class="nav-item active1"> <a class="nav-link active" href="./solutions.html">Solutions</a> </li>
+        <li class="nav-item cust-dropdown" id="drop-1"> <a class="nav-link" href="#">Sectors<i class="fas fa-chevron-down"></i></a><!-- mega dropdown section -->
+          <div class="mega-dropdown">
+            <div class="container">
+              <div class="row">
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"                         alt="Infrastructure "/>
+                    <h4>Infrastructure</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./interior-fit-outs.html"> <img
+                          src="./gallery/homeVideos/interior-fitouts.png"
+                          alt="Interior fit outs"/>
+                    <h4>Interior Fit Outs</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./data-center.html"> <img
+                          src="./gallery/homeVideos/data-center.png"
+                          alt="Data Center"/>
+                    <h4>Data Center</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./renewable-energy.html"
+                        ><img
+                          src="./gallery/homeVideos/renewable-energy.png"
+                          alt="Renewable Energy"/>
+                    <h4>Renewable Energy</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./transmission-distribution.html"> <img
+                          src="./gallery/homeVideos/tranmission-distribution.png"
+                          alt="Transmission & Distribution"/>
+                    <h4>Transmission & Distribution</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./cleaning-room.html"> <img
+                          src="./gallery/homeVideos/clean-room.png"
+                          alt="Cleaning Room"/>
+                    <h4>Clean Room</h4>
+                    </a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"> <a class="nav-link" href="./projects111.html">Projects </a> </li>
+        <li class="nav-item"><a class="nav-link" href="./csr-initiatives.html">CSR Initiatives</a></li>
+        <!-- <li class="nav-item"> <a class="nav-link" href="./press-release.html">Press Release </a> </li>-->
+        
+        <li class="nav-item"><a class="nav-link" href="./careers.html">Careers</a></li>
+        <!--<li class="nav-item"> <a class="nav-link" href="./careers.html">Career </a> </li>-->
+        <li class="nav-item dropdown-top-heading"  id="drop-2"> <a class="nav-link" href="#"> Contact <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul>
+                <li><a href="contact.php">Contact</a></li>
+                <li> <a href="vendor-registration.php">Vendor Registration</a> </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Header navbar End-->
+
+    <!-- Breadcrumb Section Start -->
+    <div class="container-hero-body">
+      <div class="container-hero contact-container-hero">
+        <!-- Background GIF -->
+        <div class="background">
+          <img
+            src="./gallery/about-section.jpg"
+            alt="About Nutech Contracts "/>
+        </div>
+        <!-- Black Overlay -->
+        <div class="overlay"></div>
+        <div class="content">
+          <h1 class="underline-text">Our Projects</h1>
+        </div>
+      </div>
+
+
+    </div>
+    <!-- Breadcrumb Section End -->
+
+    <!-- projects -->
+
+         <div class="container tabs-outer">
+     <label for="zoneSelect">Select Zone:</label>
+  <div class="dropdown-wrapper">
+    <select id="zone-filter" class="zone-dropdown">
+      <option value="all" selected>All Zones</option>
+      <option value="north">North</option>
+      <option value="south">South</option>
+      <option value="east">East</option>
+      <option value="west">West</option>
+    </select>
+  </div>
+      
+      </div>
+    </div>
+    <div class="card-container container" id="card-container">
+     
+      
+      <!-- <div class="modals-container" id="modals-container"></div> -->
+
+      <!-- Popup -->
+      <div class="popup-overlay" id="popupOverlay"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-close" onclick="closePopup()">
+          <span onclick="closePopup()">×</span>
+        </div>
+        <img id="popupImage" src="" alt="Popup Image" />
+        <h5 id="popup-heading"></h5>
+        <p> <i class="fas fa-dollar-sign"></i> Price - <span  id="popupText"></span></p>
+         <p> <i class="fas fa-calendar"></i> Year - <span  id="popupTextYear"></span></p>
+      </div>
+      <script>
+
+      const projects = [
+  [
+    "Haier Appliance (India) Ltd", "Hyderabad", "120 CR", "2025", "./microsoft.html", "upcoming", "gallery/PROJ/haier-appliances.webp", "south"
+  ],
+   [
+    "Microsoft", "Hyderabad", "56.40 CR", "2024", "./microsoft.html", "upcoming", "gallery/PROJ/microsoft.png", "south"
+  ],		  
+  [
+    "TCS Olympus", "Mumbai", "23 CR", "2023", "./microsoft.html", "upcoming", "gallery/PROJ/tcsolympus.png", "west"
+  ],
+  [
+    "Barclays", "Noida", "20.06 CR", "2022", "./microsoft.html", "upcoming", "gallery/PROJ/barclays,noida.png", "north"
+  ],
+  [
+    "Ciena", "Gurgaon", "9 CR", "2022", "./microsoft.html", "upcoming", "gallery/PROJ/ceina.png", "north"
+  ],
+  [
+    "American Express", "Gurgaon", "35.22 CR", "2024", "./microsoft.html", "completed", "gallery/PROJ/americanexpress.png", "north"
+  ],
+  [
+    "TCS", "Adibatla", "20.28 CR", "2024", "./microsoft.html", "completed", "gallery/PROJ/tcs,adibatla.png", "south"
+  ],
+  [
+    "New Parliament Building", "New Delhi", "28.20 CR", "2023", "./microsoft.html", "completed", "gallery/PROJ/parliament.png", "north"
+  ],
+  [
+    "Tata Electronics", "Hosur", "40.36 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/tataelectronics.png", "south"
+  ],
+  [
+    "TCS", "Lucerna", "10.23 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/tcslucerna.png", "north"
+  ],
+  [
+    "TCS", "Pune", "7.60 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/tcs,pune.png", "west"
+  ],
+  [
+    "Wika", "Ghaziabad", "3.05 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/wika,ghaziabad.png", "north"
+  ],
+  [
+    "jcb", "ballabgarh", "4.01 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/jcb.png", "north"
+  ],
+  [
+    "FMRI", "Gurgaon", "39.44 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/Haier,NipgNoida.png", "north"
+  ],
+  [
+    "Cadence", "Noida", "9.59 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/ceina.png", "north"
+  ],
+  [
+    "Embessy Oxygen Business Park", "Noida", "13.86 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/Noidapark.png", "north"
+  ],
+  [
+    "TCS", "Noida", "15.25 CR", "2022", "./microsoft.html", "completed", "gallery/PROJ/tcs,noida.png", "north"
+  ],
+];
+     
+    //   const projects = [
+    //     [
+    //       "Microsoft",
+    //       "Hyderabad",
+    //       "56.20 CR",
+    //       "2024",
+    //       "./microsoft.html",
+    //       "upcoming",
+    //       "gallery/PROJ/microsoft.png",
+    //     ],
+    //     [
+    //       "TCS Olympus",
+    //       "Mumbai",
+    //       "45.20 CR",
+    //       "2023",
+    //       "./microsoft.html",
+    //       "upcoming",
+    //       "gallery/PROJ/tcsolympus.png",
+    //     ],
+
+    //     [
+    //       "Barclays",
+    //       "Noida",
+    //       "40.06 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "upcoming",
+    //       "gallery/PROJ/barclays,noida.png",
+    //     ],
+
+    //     [
+    //       "Ciena",
+    //       "Gurgaon",
+    //       "40.06 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "upcoming",
+    //       "gallery/PROJ/ceina.png",
+    //     ],
+
+    //     [
+    //       "American Express",
+    //       "Gurgaon",
+    //       "30.10 CR",
+    //       "2024",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/americanexpress.png",
+    //     ],
+    //     [
+    //       "TCS",
+    //       "Adibatla",
+    //       "24.02 CR",
+    //       "2024",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/tcs,adibatla.png",
+    //     ],
+    //     [
+    //       "New Parliament Building",
+    //       "New Delhi",
+    //       "23.90 CR",
+    //       "2023",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/parliament.png",
+    //     ],
+    //     [
+    //       "Tata Electronics",
+    //       "Hosur",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/tataelectronics.png",
+    //     ],
+
+    //     [
+    //       "TCS",
+    //       "Lucerna",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/tcslucerna.png",
+    //     ],
+
+    //     [
+    //       "TCS",
+    //       "Pune",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/tcs,pune.png",
+    //     ],
+
+    //     [
+    //       "Wika",
+    //       "Ghaziabad",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/wika,ghaziabad.png",
+    //     ],
+
+    //     [
+    //       "jcb",
+    //       "ballabgarh",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/jcb.png",
+    //     ],
+
+    //     [
+    //       "FMRI",
+    //       "Gurgaon",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/Haier,NipgNoida.png",
+    //     ],
+
+    //     [
+    //       "Cadence",
+    //       "Noida",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/ceina.png",
+    //     ],
+
+    //     [
+    //       "Embessy oxygen business park",
+    //       "Noida",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/Noidapark.png",
+    //     ],
+
+    //     [
+    //       "TCS",
+    //       "Noida",
+    //       "22.21 CR",
+    //       "2022",
+    //       "./microsoft.html",
+    //       "completed",
+    //       "gallery/PROJ/tcs,noida.png",
+    //     ],
+    //   ];
+
+      
+const projectsModal = [
+    {
+    title: "Haier Appliance (India) Ltd",
+    image: "gallery/PROJ/haier-appliances.webp",
+    location: "Hyderabad",
+    price: "120 CR",
+    year: "2025",
+    status: "upcoming",
+    zone: "south"
+  },
+	{
+    title: "Microsoft",
+    image: "gallery/PROJ/microsoft.png",
+    location: "Hyderabad",
+    price: "56.40 CR",
+    year: "2024",
+    status: "upcoming",
+    zone: "south"
+  },
+  {
+    title: "TCS Olympus",
+    image: "gallery/PROJ/tcsolympus.png",
+    location: "Mumbai",
+    price: "23 CR",
+    year: "2023",
+    status: "upcoming",
+    zone: "west"
+  },
+  {
+    title: "Barclays",
+    image: "gallery/PROJ/barclays,noida.png",
+    location: "Noida",
+    price: "20.06 CR",
+    year: "2022",
+    status: "upcoming",
+    zone: "north"
+  },
+  {
+    title: "Ciena",
+    image: "gallery/PROJ/ceina.png",
+    location: "Gurgaon",
+    price: "9 CR",
+    year: "2022",
+    status: "upcoming",
+    zone: "north"
+  },
+  {
+    title: "American Express",
+    image: "gallery/PROJ/americanexpress.png",
+    location: "Gurgaon",
+    price: "35.22 CR",
+    year: "2024",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "TCS",
+    image: "gallery/PROJ/tcs,adibatla.png",
+    location: "Adibatla",
+    price: "20.28 CR",
+    year: "2024",
+    status: "completed",
+    zone: "south"
+  },
+  {
+    title: "New Parliament Building",
+    image: "gallery/PROJ/parliament.png",
+    location: "New Delhi",
+    price: "28.20 CR",
+    year: "2023",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "Tata Electronics",
+    image: "gallery/PROJ/tataelectronics.png",
+    location: "Hosur",
+    price: "40.36 CR",
+    year: "2022",
+    status: "completed",
+    zone: "south"
+  },
+  {
+    title: "TCS",
+    image: "gallery/PROJ/tcslucerna.png",
+    location: "Lucerna",
+    price: "10.23 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "TCS",
+    image: "gallery/PROJ/tcs,pune.png",
+    location: "Pune",
+    price: "7.60 CR",
+    year: "2022",
+    status: "completed",
+    zone: "west"
+  },
+  {
+    title: "Wika",
+    image: "gallery/PROJ/wika,ghaziabad.png",
+    location: "Ghaziabad",
+    price: "3.05 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "JCB",
+    image: "gallery/PROJ/jcb.png",
+    location: "Ballabgarh",
+    price: "4.01 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "FMRI",
+    image: "gallery/PROJ/Haier,NipgNoida.png",
+    location: "Gurgaon",
+    price: "39.44 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "Cadence",
+    image: "gallery/PROJ/ceina.png",
+    location: "Noida",
+    price: "9.59 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "Embessy Oxygen Business Park",
+    image: "gallery/PROJ/Noidapark.png",
+    location: "Noida",
+    price: "13.86 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+  {
+    title: "TCS",
+    image: "gallery/PROJ/tcs,noida.png",
+    location: "Noida",
+    price: "15.25 CR",
+    year: "2022",
+    status: "completed",
+    zone: "north"
+  },
+];
+
+
+
+        const container = document.getElementById("card-container");
+const dropdown = document.getElementById("zone-filter");
+        // Create cards
+function displayProjects(filteredProjects) {
+  container.innerHTML = ""; // Clear container first
+
+  filteredProjects.forEach((project, index) => {
+    container.innerHTML += `
+      <div class="card-outer" data-modal="${project[6]}">
+        <div class="image-box">
+          <img src="${project[6]}" alt="Project Image" />
+        </div>
+        <div class="card">
+          <h3><i class="fas fa-building"></i> ${project[0]}</h3>
+          <div class="card-info">
+            <p><i class="fas fa-map-marker-alt"></i><strong> Location:</strong> &nbsp;${project[1]}</p>
+            <p><i class="fas fa-dollar-sign"></i><strong> Order Value:</strong> &nbsp;${project[2]}</p>
+            <p><i class="fas fa-calendar"></i><strong> Year:</strong> &nbsp;${project[3]}</p>
+          </div>
+          <div class="projects-card-btn-outer" onclick="showPopup(${index})">
+            <button class="projects-card-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+    `;
+  });
+}
+
+// Call on load to display all projects
+displayProjects(projects);
+
+// Filtering logic
+dropdown.addEventListener("change", () => {
+  const selectedZone = dropdown.value.toLowerCase();
+  if (selectedZone === "all") {
+    displayProjects(projects);
+  } else {
+    const filtered = projects.filter(p => p[7] === selectedZone);
+    displayProjects(filtered);
+  }
+});
+
+displayProjects(projects);
+
+
+dropdown.addEventListener("change", () => {
+  const selectedZone = dropdown.value.toLowerCase();
+  if (selectedZone === "all") {
+    displayProjects(projects);
+  } else {
+    const filtered = projects.filter(p => p[7] === selectedZone);
+    displayProjects(filtered);
+  }
+});
+
+        // Show popup
+        function showPopup(index) {
+          document.getElementById(
+            "popupImage"
+          ).src = `${projectsModal[index].image}`; // Use the image from projectsModal
+          // projectsModal[index].image;
+        
+document.getElementById("popup-heading").textContent = `${projectsModal[index].title} - ${projectsModal[index].location}`;
+          document.getElementById("popupText").innerHTML =
+           `${ projectsModal[index].price}`;
+          document.getElementById("popupTextYear").innerHTML =
+           `${ projectsModal[index].year}` 
+          document.getElementById("popupOverlay").style.display = "block";
+          document.getElementById("popupBox").style.display = "block";
+        }
+
+        // Close popup
+        function closePopup() {
+          document.getElementById("popupOverlay").style.display = "none";
+          document.getElementById("popupBox").style.display = "none";
+        }
+
+
+      </script>
+    </div>
+
+    <!-- projects -->
+
+<!-- Footer Start Here -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 company-description">
+        <h4>Nutech</h4>
+        <p>Nutech delivers innovative, sustainable solutions in Interior Fit-outs, Renewable Energy, Data Centers, Clean Rooms, and Transmission & Distribution. We specialize in providing comprehensive 360° project solutions, offering a full range of MEP (Mechanical, Electrical, and Plumbing) as well as Civil and Interior services for both multinational corporations and domestics.</p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-4 col-xl-4 contact">
+        <!-- <h4>Address</h4> -->
+         
+        <p><b>Head Office</b></p>
+        <p class="footer-adresses-block">  <span><i class="fas fa-map-marker-alt"></i></span> <span>Plot-56, Pocket-1, Jasola Vihar, New Delhi - 110025 </span> </p>     
+       
+       <p><b>Branch Office</b></p>
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Shop No 87, S No 9/2, J J Chambers, Yerwada, Pune, Maharashtra, 411006 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>First Floor, 1-87/12, Rai Durg Shaikpet, Hyderabad, Telangana, 500008 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Unit No 204, 2nd Floor, Sofia Choice, St Mark Road, Bangalore-560001.  </span> </p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-2 col-xl-2 quick-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="csr-initiatives.html">CSR Initiatives</a></li><!--  <li><a href="press-release.html">Press Release</a></li>-->
+          <li><a href="solutions.html">Solutions</a></li>
+		  <li><a href="projects.html">Projects</a></li>
+			<li><a href="careers.html">Career</a></li>
+          <li><a href="clients.html">Our Clients</a></li>
+          <li><a href="contact.php">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 follow">
+        <h4>Contact Us</h4>
+         <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-98100 45028</span></p>
+           <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-81308 02381</span></p>
+        <p><i class="fas fa-envelope"></i> <span>info@nutechcontracts.com </span></p>
+        <br><h4>Follow Us at</h4>
+	<ul class="social-icons">
+          <li> <a href="#"><i class="fab fa-linkedin"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-twitter"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-facebook"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-instagram"></i></a> </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p>&copy; 2025 Nutech Contracts Pvt. Ltd. All Rights Reserved.</p>
+</div>
+<script src="./sidebar.js"></script>
+<!-- Footer End Here -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/odometer.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Read More Modals</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 999;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        overflow-y: auto;
+        transition: opacity 0.3s ease;
+      }
+
+      .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 20px 20px 70px; /* bottom padding to avoid overlap with fixed button */
+        border-radius: 8px;
+        width: 80%;
+        max-width: 600px;
+        max-height: 80vh;
+        overflow-y: auto;
+        position: relative;
+        animation: fadeIn 0.3s ease-in-out;
+      }
+
+      .modal-content h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #b30000; /* Elegant deep red */
+        border-left: 4px solid #b30000;
+        padding-left: 10px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        background: #fff8f8;
+        border-radius: 4px;
+      }
+
+      @keyframes fadeIn {
+        from {
+          transform: translateY(-20px);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      .close {
+        position: absolute;
+        top: 10px;
+        right: 20px;
+        font-size: 28px;
+        cursor: pointer;
+        color: #aaa;
+      }
+
+      .close:hover {
+        color: #000;
+      }
+
+      button.readMoreBtn {
+        margin: 10px;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      /* Juicy red fixed apply button */
+      .apply-btn {
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #d80000;
+        color: white;
+        padding: 15px 40px;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(216, 0, 0, 0.7);
+        text-decoration: none;
+        text-align: center;
+        z-index: 1001;
+        transition: background-color 0.3s ease;
+      }
+
+      .apply-btn:hover {
+        background-color: #a30000;
+        box-shadow: 0 6px 20px rgba(163, 0, 0, 0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Buttons -->
+    <button class="readMoreBtn" data-modal="modal1">Read More 1</button>
+    <button class="readMoreBtn" data-modal="modal2">Read More 2</button>
+    <button class="readMoreBtn" data-modal="modal3">Read More 3</button>
+    <button class="readMoreBtn" data-modal="modal4">Read More 4</button>
+
+    <!-- Modals -->
+    <div id="modal1" class="modal">
+      <div class="modal-content">
+        <span class="close" data-modal="modal1">&times;</span>
+        <h2><b>Job Title:</b> Project Manager - Electrical Engineering</h2>
+        <p>
+          <b>About Us:</b><br />
+          Nutech Contracts Private Limited is India’s leading MEPF, HVAC, and
+          General Contracts Contracting Company with over 17 years of experience
+          in providing expert services.
+        </p>
+        <p>
+          <b>Job Summary:</b><br />
+          We are seeking a highly motivated and experienced Project Manager with
+          a strong background in Electrical Engineering to join our team
+          immediately. The ideal candidate will have a proven track record of
+          successfully managing complex electrical projects from inception to
+          completion, ensuring projects are on time, within budget, and meet the
+          highest quality standards. This role requires excellent leadership,
+          communication, and problem-solving skills, as well as a deep
+          understanding of electrical systems and construction practices.
+        </p>
+        <div>
+          <b>Responsibilities:</b>
+          <ul>
+            <li>
+              Lead and manage all aspects of electrical projects, including
+              planning, execution, budgeting, scheduling, and resource
+              allocation.
+            </li>
+            <li>
+              Develop detailed project plans, including scope, timelines,
+              budgets, and resource requirements.
+            </li>
+            <li>
+              Manage project teams, including electricians, subcontractors, and
+              other personnel, ensuring effective communication and
+              collaboration.
+            </li>
+            <li>
+              Monitor project progress, identify potential risks and challenges,
+              and implement effective solutions.
+            </li>
+            <li>
+              Ensure compliance with all relevant safety regulations, codes, and
+              standards.
+            </li>
+            <li>
+              Manage project budgets and track expenses, ensuring projects are
+              delivered within budget.
+            </li>
+            <li>
+              Communicate effectively with clients, architects, engineers, and
+              other stakeholders.
+            </li>
+            <li>
+              Prepare and present project reports, including progress updates,
+              cost tracking, and risk assessments.
+            </li>
+            <li>Negotiate contracts and manage subcontractor agreements.</li>
+            <li>
+              Conduct regular site visits to monitor progress and ensure quality
+              control.
+            </li>
+            <li>
+              Close out projects effectively, including documentation, handover,
+              and client satisfaction.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <b>Qualifications:</b>
+          <ul>
+            <li>Bachelor's degree in Electrical Engineering.</li>
+            <li>
+              Minimum of 10 years of experience in project management within the
+              electrical contracting industry.
+            </li>
+            <li>
+              Proven track record of successfully managing complex electrical
+              projects.
+            </li>
+            <li>
+              Strong understanding of electrical systems, construction
+              practices, and relevant codes and standards (e.g., NEC, IEC).
+            </li>
+            <li>
+              Excellent leadership, communication, and interpersonal skills.
+            </li>
+            <li>
+              Ability to manage project teams and subcontractors effectively.
+            </li>
+            <li>Strong problem-solving and decision-making skills.</li>
+            <li>
+              Proficiency in project management software (e.g., MS Project,
+              Primavera P6).
+            </li>
+            <li>PMP certification is a plus.</li>
+          </ul>
+        </div>
+        <p>
+          <b>To Apply:</b><br />
+          This is an immediate hiring opportunity. Interested candidates are
+          encouraged to submit their resume and cover letter to
+          <a href="mailto:hr1@nutechcontracts.com">hr1@nutechcontracts.com</a>.
+        </p>
+      </div>
+      <a href="apply.html" class="apply-btn">Apply Now</a>
+    </div>
+
+    <!-- Repeat the same for modal2, modal3, modal4 -->
+
+    <div id="modal2" class="modal">
+      <div class="modal-content">
+        <span class="close" data-modal="modal2">&times;</span>
+        <h2><b>Job Title:</b> Project Manager - Electrical Engineering</h2>
+        <!-- content same as modal1 for example -->
+        <!-- ... -->
+      </div>
+      <a href="apply.html" class="apply-btn">Apply Now</a>
+    </div>
+
+    <div id="modal3" class="modal">
+      <div class="modal-content">
+        <span class="close" data-modal="modal3">&times;</span>
+        <h2><b>Job Title:</b> Project Manager - Electrical Engineering</h2>
+        <!-- content same as modal1 for example -->
+        <!-- ... -->
+      </div>
+      <a href="apply.html" class="apply-btn">Apply Now</a>
+    </div>
+
+    <div id="modal4" class="modal">
+      <div class="modal-content">
+        <span class="close" data-modal="modal4">&times;</span>
+        <h2><b>Job Title:</b> Project Manager - Electrical Engineering</h2>
+        <!-- content same as modal1 for example -->
+        <!-- ... -->
+      </div>
+      <a href="apply.html" class="apply-btn">Apply Now</a>
+    </div>
+
+    <script>
+      // Script to open and close modals
+      const readMoreBtns = document.querySelectorAll(".readMoreBtn");
+      const modals = document.querySelectorAll(".modal");
+      const closeBtns = document.querySelectorAll(".close");
+
+      readMoreBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const modalId = btn.getAttribute("data-modal");
+          document.getElementById(modalId).style.display = "block";
+        });
+      });
+
+      closeBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const modalId = btn.getAttribute("data-modal");
+          document.getElementById(modalId).style.display = "none";
+        });
+      });
+
+      // Close modal if user clicks outside modal content
+      window.addEventListener("click", (e) => {
+        modals.forEach((modal) => {
+          if (e.target === modal) {
+            modal.style.display = "none";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

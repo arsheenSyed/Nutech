@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutech Sidebar Menu</title>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      rel="stylesheet" />
+
+    <style>
+      /* Navbar */
+      .nutech-navbar {
+        background-color: #191919;
+        color: white;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 100px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80%;
+        z-index: 1000;
+      }
+
+      .nutech-logo {
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .nutech-menu-toggle i {
+        font-size: 24px;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+      }
+
+      .nutech-menu-toggle .rotate {
+        transform: rotate(90deg);
+      }
+
+      /* Overlay */
+      .nutech-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.4s ease, visibility 0.4s ease;
+        z-index: 997;
+      }
+
+      .nutech-overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* Sidebar */
+      .nutech-sidebar {
+        width: 280px;
+        height: 100vh;
+        background-color: #191919;
+        color: white;
+        padding: 20px;
+        box-sizing: border-box;
+        position: fixed;
+        top: 0;
+        right: 0;
+        transform: translateX(100%);
+        transition: transform 0.4s ease-in-out;
+        z-index: 998;
+        padding-top: 80px;
+        overflow-y: auto;
+      }
+
+      .nutech-sidebar.active {
+        transform: translateX(0);
+      }
+
+      /* Menus */
+      .nutech-menu,
+      .nutech-submenu {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        opacity: 0;
+        transform: translateX(20px);
+        pointer-events: none;
+        position: absolute;
+        transition: opacity 0.4s ease, transform 0.4s ease;
+        width: 100%;
+      }
+
+      .nutech-menu.visible,
+      .nutech-submenu.visible {
+        opacity: 1;
+        transform: translateX(0);
+        pointer-events: auto;
+        position: relative;
+      }
+
+      .nutech-menu li,
+      .nutech-submenu li {
+        padding: 12px 0;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #333;
+      }
+
+      .nutech-menu li:hover,
+      .nutech-submenu li:hover {
+        background-color: #333;
+      }
+
+      .nutech-back {
+        color: #ff4d4d;
+        font-weight: bold;
+      }
+
+      .nutech-content {
+        padding-top: 80px;
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="nutech-navbar-wrapper">
+      <div class="container">
+        <div class="nutech-navbar">
+          <div class="nutech-logo">
+            <img src="./gallery/logos/nav-logo.png" alt="" srcset="" />
+          </div>
+          <div class="nutech-menu-toggle" id="nutechToggleBtn">
+            <i class="fas fa-bars" id="nutechToggleIcon"></i>
+          </div>
+        </div>
+
+        <!-- Overlay -->
+        <div class="nutech-overlay" id="nutechOverlay"></div>
+
+        <!-- Sidebar -->
+        <div class="nutech-sidebar" id="nutechSidebar">
+          <!-- Main Menu -->
+          <ul class="nutech-menu visible" id="nutechMainMenu">
+            <li><a href="./index.html">Home</a></li>
+            <li id="nutechOpenSectors">
+              Sectors <i class="fas fa-angle-right"></i>
+            </li>
+            <li><a href="./solutions.html">Solutions</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li id="nutechOpenProjects">
+              Projects <i class="fas fa-angle-right"></i>
+            </li>
+            <li><a href="./csr-initiatives.html">CSR Initiatives</a></li>
+            <li id="nutechOpenContact">
+              Contact <i class="fas fa-angle-right"></i>
+            </li>
+          </ul>
+
+          <!-- Sectors Submenu -->
+          <ul class="nutech-submenu" id="nutechSectorsSubmenu">
+            <li class="nutech-back" id="nutechBackFromSectors">
+              <i class="fas fa-angle-left"></i> Back
+            </li>
+            <li><a href="./infrastructure.html">Infrastructure</a></li>
+            <li><a href="./interior-fit-outs.html">Interior Fit Outs</a></li>
+            <li><a href="./data-center.html">Data Center</a></li>
+            <li><a href="./renewable-energy.html">Renewable Energy</a></li>
+            <li>
+              <a href="./transmission-distribution.html"
+                >Transmission & Distribution</a
+              >
+            </li>
+            <li><a href="./cleaning-room.html">Clean Room</a></li>
+          </ul>
+
+          <!-- Projects Submenu -->
+          <ul class="nutech-submenu" id="nutechProjectsSubmenu">
+            <li class="nutech-back" id="nutechBackFromProjects">
+              <i class="fas fa-angle-left"></i> Back
+            </li>
+            <li><a href="./projects.html">All Projects</a></li>
+          </ul>
+
+          <!-- Contact Submenu -->
+          <ul class="nutech-submenu" id="nutechContactSubmenu">
+            <li class="nutech-back" id="nutechBackFromContact">
+              <i class="fas fa-angle-left"></i> Back
+            </li>
+            <li><a href="contact.php">Contact</a></li>
+            <li><a href="vendor-registration.php">Vendor Registration</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Page Content -->
+    <div class="nutech-content">
+      <h2>Welcome to Nutech</h2>
+      <p>This is the main content section.</p>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      const nutechSidebar = document.getElementById("nutechSidebar");
+      const nutechOverlay = document.getElementById("nutechOverlay");
+      const nutechToggleBtn = document.getElementById("nutechToggleBtn");
+      const nutechToggleIcon = document.getElementById("nutechToggleIcon");
+
+      const nutechMainMenu = document.getElementById("nutechMainMenu");
+      const nutechServicesSubmenu = document.getElementById(
+        "nutechServicesSubmenu"
+      );
+      const nutechProjectsSubmenu = document.getElementById(
+        "nutechProjectsSubmenu"
+      );
+
+      const nutechOpenServices = document.getElementById("nutechOpenServices");
+      const nutechOpenProjects = document.getElementById("nutechOpenProjects");
+      const nutechBackFromServices = document.getElementById(
+        "nutechBackFromServices"
+      );
+      const nutechBackFromProjects = document.getElementById(
+        "nutechBackFromProjects"
+      );
+
+      let sidebarOpen = false;
+
+      function toggleSidebar() {
+        sidebarOpen = !sidebarOpen;
+        nutechSidebar.classList.toggle("active");
+        nutechOverlay.classList.toggle("active");
+        nutechToggleIcon.classList.toggle("rotate");
+        nutechToggleIcon.classList.toggle("fa-bars");
+        nutechToggleIcon.classList.toggle("fa-times");
+
+        if (!sidebarOpen) {
+          showMainMenu();
+        }
+      }
+
+      function showMainMenu() {
+        nutechMainMenu.classList.add("visible");
+        nutechServicesSubmenu.classList.remove("visible");
+        nutechProjectsSubmenu.classList.remove("visible");
+      }
+
+      nutechToggleBtn.addEventListener("click", toggleSidebar);
+      nutechOverlay.addEventListener("click", toggleSidebar);
+
+      nutechOpenServices.addEventListener("click", () => {
+        nutechMainMenu.classList.remove("visible");
+        nutechServicesSubmenu.classList.add("visible");
+      });
+
+      nutechOpenProjects.addEventListener("click", () => {
+        nutechMainMenu.classList.remove("visible");
+        nutechProjectsSubmenu.classList.add("visible");
+      });
+
+      nutechBackFromServices.addEventListener("click", showMainMenu);
+      nutechBackFromProjects.addEventListener("click", showMainMenu);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<lang="en"><head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Nutech Contracts | MEP Services | Electrical Services | Interior Fitouts | Clean Room </title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"/><!-- fontawesome icons --> 
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+<!-- index.css -->
+<link rel="stylesheet" href="./css/index.css" />
+<!-- Roboto -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+<!-- Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2? family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+<!-- odometer  -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css"/>
+
+<!-- bebase bueue -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" /><!-- slider -->
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<!-- about css -->
+<link rel="stylesheet" href="./css/about.css" />
+<link rel="stylesheet" href="./css/contact.css" />
+</head> <!-- lightbox -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/css/lightgallery-bundle.min.css"/>
+<style>
+  .mySwiper {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 0;
+    /* margin-top: 40px;
+    margin-bottom: 60px; */
+  }
+
+  .swiper h3 {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .swiper-slide {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  .swiper-slide:hover {
+    transform: scale(1.05);
+  }
+
+  .swiper-slide img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none !important;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: red !important;
+  }
+</style>
+<body>
+<!--Header navbar Start--> 
+<!-- Top Bar -->
+<div class="nutech-navbar-wrapper">
+  <div class="container">
+    <div class="nutech-navbar">
+      <div class="nutech-logo"><a href="./index.html"><img src="./gallery/logos/nav-logo.png" alt="" srcset=""></a></div>
+      <div class="nutech-menu-toggle" id="nutechToggleBtn"> <i class="fas fa-bars" id="nutechToggleIcon"></i> </div>
+    </div>
+  </div>
+  
+  <!-- Overlay -->
+  <div class="nutech-overlay" id="nutechOverlay"></div>
+  
+  <!-- Sidebar -->
+  <div class="nutech-sidebar" id="nutechSidebar"> 
+    <!-- Main Menu -->
+    <ul class="nutech-menu visible" id="nutechMainMenu">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./solutions.html">Solutions</a></li>
+      <li id="nutechOpenServices"> Sectors <i class="fas fa-angle-right"></i> </li>
+      <li><a href="./projects111.html">Projects</a></li>
+      <li><a href="./careers.html">Careers</a></li>
+      <li id="nutechOpenProjects"> Contact <i class="fas fa-angle-right"></i> </li>
+    </ul>
+    
+    <!-- Services Submenu -->
+    <ul class="nutech-submenu" id="nutechServicesSubmenu">
+      <li class="nutech-back" id="nutechBackFromServices"> <i class="fas fa-angle-left"></i> Back </li> <li> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"  alt="Infrastructure "/>  <h6>Infrastructure</h6>  </a> </li>
+      <li> <a href="./interior-fit-outs.html"> <img src="./gallery/homeVideos/interior-fitouts.png"  alt="Infrastructure "/>
+        <h6>Interior Fitouts</h6>
+        </a> </li>
+      <li> <a href="./data-center.html"> <img src="./gallery/homeVideos/data-center.png"  alt="Infrastructure "/>
+        <h6>Data Center</h6>
+        </a> </li>
+      <li> <a href="./renewable-energy.html"> <img src="./gallery/homeVideos/renewable-energy.png"  alt="Infrastructure "/>
+        <h6>Renewable Energy</h6>
+        </a> </li>
+      <li> <a href="./transmission-distribution.html"> <img src="./gallery/homeVideos/tranmission-distribution.png"  alt="Infrastructure "/>
+        <h6>Transmission & Distribution</h6>
+        </a> </li>
+      <li> <a href="./cleaning-room.html"> <img src="./gallery/homeVideos/clean-room.png"  alt="Infrastructure "/>
+        <h6>Clean Rooms</h6>
+        </a> </li>
+    </ul>
+    
+    <!-- Projects Submenu -->
+    <ul class="nutech-submenu" id="nutechProjectsSubmenu">
+      <li class="nutech-back" id="nutechBackFromProjects"> <i class="fas fa-angle-left"></i> Back </li>
+      <li> <a href="./contact.php">Contact Us</a></li>
+      <li><a href="./vendor-registration.php">Vendor Registration</a></li>
+    </ul>
+  </div>
+</div>
+	
+<nav class="navbar navbar-expand-xl navbar-light cust-navbar home-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a> 
+    <!--    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"></span> </button> -->
+    <button
+        id="hamburger-outer"
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+    <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item active1"> <a class="nav-link active" href="./index.html">Home</a> </li>
+        <li class="nav-item"><a class="nav-link" href="./about.html">About </a></li> 
+        <li class="nav-item active1"> <a class="nav-link active" href="./solutions.html">Solutions</a> </li>
+        <li class="nav-item cust-dropdown" id="drop-1"> <a class="nav-link" href="#">Sectors<i class="fas fa-chevron-down"></i></a><!-- mega dropdown section -->
+          <div class="mega-dropdown">
+            <div class="container">
+              <div class="row">
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"                         alt="Infrastructure "/>
+                    <h4>Infrastructure</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./interior-fit-outs.html"> <img
+                          src="./gallery/homeVideos/interior-fitouts.png"
+                          alt="Interior fit outs"/>
+                    <h4>Interior Fit Outs</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./data-center.html"> <img
+                          src="./gallery/homeVideos/data-center.png"
+                          alt="Data Center"/>
+                    <h4>Data Center</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./renewable-energy.html"
+                        ><img
+                          src="./gallery/homeVideos/renewable-energy.png"
+                          alt="Renewable Energy"/>
+                    <h4>Renewable Energy</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./transmission-distribution.html"> <img
+                          src="./gallery/homeVideos/tranmission-distribution.png"
+                          alt="Transmission & Distribution"/>
+                    <h4>Transmission & Distribution</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./cleaning-room.html"> <img
+                          src="./gallery/homeVideos/clean-room.png"
+                          alt="Cleaning Room"/>
+                    <h4>Clean Room</h4>
+                    </a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"> <a class="nav-link" href="./projects111.html">Projects </a> </li>
+        <li class="nav-item"><a class="nav-link" href="./csr-initiatives.html">CSR Initiatives</a></li>
+        <!-- <li class="nav-item"> <a class="nav-link" href="./press-release.html">Press Release </a> </li>-->
+        
+        <li class="nav-item"><a class="nav-link" href="./careers.html">Careers</a></li>
+        <!--<li class="nav-item"> <a class="nav-link" href="./careers.html">Career </a> </li>-->
+        <li class="nav-item dropdown-top-heading"  id="drop-2"> <a class="nav-link" href="#"> Contact <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul>
+                <li><a href="contact.php">Contact</a></li>
+                <li> <a href="vendor-registration.php">Vendor Registration</a> </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Header navbar End--> 
+
+<script>
+  window.addEventListener("scroll", function () {
+    let navbar = document.querySelector(".cust-navbar");
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+<style>
+.scrolled {
+    background-color: black !important;
+    transition: background-color 0.3s ease-in-out;
+}
+</style>
+<div class="container-hero contact-container-hero">
+  <!-- Background GIF -->
+  <div class="background"><img
+          src="./gallery/plumbing/hero-plumbing.jpg"
+          alt="About Nutech Contracts "/></div>
+  <!-- Black Overlay -->
+  <div class="overlay"></div>
+  <div class="content">
+    <h1 class="underline-text">PHE,PLUMBING & FIRE FIGHTING</h1>
+  </div>
+</div>
+<style>
+.containers {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+/* Header Section */
+.header {
+    text-align: center;
+    padding: 20px 10px;
+    background: linear-gradient(90deg, #ffffff, #ffffff);
+    color: #fff;
+    border-radius: 10px 10px 0 0;
+}
+.header .small-text {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.header .main-title {
+    font-size: 32px;
+    font-weight: bold;
+}
+/* Grid Layout for Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px 20px;
+}
+.card {
+    border-radius: 10px;
+    padding: 30px;
+    position: relative;
+    transition: transform 0.3s ease;
+    /* margin-top: -50px; */
+    margin-bottom: 10px;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Set icon color to red */
+.card h2 i {
+    font-size: 30px;
+    color: red;
+}
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.card ul li {
+    margin: 12px 0;
+    font-size: 18px;
+    padding-left: 35px;
+    position: relative;
+}
+.card ul li::before {
+    content: '\2192'; /* Right arrow icon */
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+    color: #e83b0f;
+    transform: translateY(2px);
+}
+/* Remove background effect */
+.card::after {
+    display: none;
+}
+.card * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+.card-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 768px) {
+.card-container {
+    grid-template-columns: 1fr;
+}
+}
+
+@media (max-width: 600px) {
+.card-container {
+    grid-template-columns: 1fr;
+}
+}
+</style>
+<div class="containers">
+  <div class="title-container">
+    <div class="small-text">services offered in phe,plumbing system & fire fighting</div>
+    <div class="main-title">Comprehensive PHE, Plumbing & Fire Fighting Solutions for Safety & Efficiency</div>
+  </div>
+  <div class="header"></div>
+  <div class="card-container">
+    <!-- Public Health Engineering Card -->
+    <div class="card">
+      <h2><i class="fa fa-tint"></i>Public Health Engineering</h2>
+      <ul>
+        <li>Sewage Pumps</li>
+        <li>Sewage Treatment Plants</li>
+        <li>Water Treatment Plants</li>
+        <li>Internal &amp; External Drainage</li>
+        <li>Waste Water Management</li>
+        <li>Disposal Systems</li>
+        <li>Rain Water Harvesting</li>
+      </ul>
+    </div>
+    <!-- Plumbing Systems Card -->
+    <div class="card">
+      <h2><i class="fa fa-faucet"></i>Plumbing Systems</h2>
+      <ul>
+        <li>Solar Water Systems</li>
+        <li>Backflow Prevention Devices</li>
+        <li>Boiler &amp; Hot Water Systems</li>
+        <li>Sanitaryware &amp; CP fittings</li>
+        <li>Water Supply Systems</li>
+        <li>Reverse Osmosis Systems</li>
+        <li>Internal &amp; External Supply</li>
+      </ul>
+    </div>
+    <!-- Fire Fighting Systems Card -->
+    <div class="card">
+      <h2><i class="fa fa-fire"></i>Fire Fighting Systems</h2>
+      <ul>
+        <li>Fire Pumping Systems</li>
+        <li>Fire Extinguishers &amp; Buckets</li>
+        <li>Fire Hydrant &amp; Wet Riser</li>
+        <li>Fire Hose Reels</li>
+        <li>Sprinkler &amp; Water Spray</li>
+        <li>Gas Fire Suppression</li>
+        <li>Fire &amp; Water Curtain Systems</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section class="grey">
+  <div class="container">
+    <div class="title-container">
+    <div class="main-title">Plumbing Projects Gallery </div>
+  </div>
+<div class="swiper mySwiper" id="lightgallery">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide" data-src="gallery/plumbing/1.jpg">
+      <img src="gallery/plumbing/1.jpg" alt="Image 1" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/2.jpg">
+      <img src="gallery/plumbing/2.jpg" alt="Image 2" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/3.jpg">
+      <img src="gallery/plumbing/3.jpg" alt="Image 3" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/4.jpg">
+      <img src="gallery/plumbing/4.jpg" alt="Image 4" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/5.jpg">
+      <img src="gallery/plumbing/5.jpg" alt="Image 5" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/6.jpg">
+      <img src="gallery/plumbing/6.jpg" alt="Image 6" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/7.jpg">
+      <img src="gallery/plumbing/7.jpg" alt="Image 7" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/8.jpg">
+      <img src="gallery/plumbing/8.jpg" alt="Image 8" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/electrical/9.jpg">
+      <img src="gallery/electrical/9.jpg" alt="Image 9" />
+    </div>
+    <div class="swiper-slide" data-src="gallery/plumbing/10.jpg">
+      <img src="gallery/plumbing/10.jpg" alt="Image 10" />
+    </div>
+  </div>
+
+  <!-- Swiper Controls -->
+  <div class="swiper-pagination"></div>
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+</div>
+</div>
+</section>
+
+
+<section class="white">
+  <div class="container">
+    <div class="title-container">
+ 
+      <div class="main-title">Fire Fighting Projects Gallery </div>
+    </div>
+    
+    <div class="swiper mySwiper2" id="lightgallery2">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide" data-src="gallery/firefighting/1.jpg"> <img src="gallery/firefighting/1.jpg" alt="firefighting 1" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/2.jpg"> <img src="gallery/firefighting/2.jpg" alt="firefighting 2" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/3.jpg"> <img src="gallery/firefighting/3.jpg" alt="firefighting 3" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/4.jpg"> <img src="gallery/firefighting/4.jpg" alt="firefighting 4" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/5.jpg"> <img src="gallery/firefighting/5.jpg" alt="firefighting 5" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/6.jpg"> <img src="gallery/firefighting/6.jpg" alt="firefighting 6" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/7.jpg"> <img src="gallery/firefighting/7.jpg" alt="firefighting 7" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/8.jpg"> <img src="gallery/firefighting/8.jpg" alt="firefighting 8" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/9.jpg"> <img src="gallery/firefighting/9.jpg" alt="firefighting 9" /> </div>
+      <div class="swiper-slide" data-src="gallery/firefighting/10.jpg"> <img src="gallery/firefighting/10.jpg" alt="firefighting 10" /> </div>
+    </div>
+    
+    <!-- Swiper Controls -->
+    
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    </div>
+    
+  </div>
+</section>
+
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/plugins/zoom/lg-zoom.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/plugins/autoplay/lg-autoplay.min.js"></script>
+
+   
+
+    <script>
+      // Swiper for Plumbing
+      const swiper = new Swiper(".mySwiper", {
+        slidesPerView: 4,
+        spaceBetween: 20,
+        loop: true,
+        speed: 800,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".plumbing-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".plumbing-next",
+          prevEl: ".plumbing-prev",
+        },
+        breakpoints: {
+          1024: { slidesPerView: 4 },
+          768: { slidesPerView: 3 },
+          480: { slidesPerView: 2 },
+          0: { slidesPerView: 1 },
+        },
+      });
+    
+      // Swiper for Fire Fighting
+      const swiper2 = new Swiper(".mySwiper2", {
+        slidesPerView: 4,
+        spaceBetween: 20,
+        loop: true,
+        speed: 800,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".firefighting-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".firefighting-next",
+          prevEl: ".firefighting-prev",
+        },
+        breakpoints: {
+          1024: { slidesPerView: 4 },
+          768: { slidesPerView: 3 },
+          480: { slidesPerView: 2 },
+          0: { slidesPerView: 1 },
+        },
+      });
+    
+      // LightGallery for Plumbing
+      const gallery = lightGallery(document.getElementById("lightgallery"), {
+        selector: ".swiper-slide",
+        plugins: [lgZoom, lgAutoplay],
+        zoom: true,
+        download: false,
+        autoplay: true,
+        slideShowAutoplay: true,
+        slideShowInterval: 3000,
+        speed: 800,
+      });
+    
+      // gallery.on("lgAfterOpen", () => {
+      //   gallery.startAutoSlide();
+      // });
+    
+      // LightGallery for Fire Fighting
+      const gallerysec = lightGallery(document.getElementById("lightgallery2"), {
+        selector: ".swiper-slide",
+        plugins: [lgZoom, lgAutoplay],
+        zoom: true,
+        download: false,
+        autoplay: true,
+        slideShowAutoplay: true,
+        slideShowInterval: 3000,
+        speed: 800,
+      });
+    
+      // gallerysec.on("lgAfterOpen", () => {
+      //   gallerysec.startAutoSlide();
+      // });
+    </script>
+
+<!-- Footer Start Here -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 company-description">
+        <h4>Nutech</h4>
+        <p>Nutech delivers innovative, sustainable solutions in Interior Fit-outs, Renewable Energy, Data Centers, Clean Rooms, and Transmission & Distribution. We specialize in providing comprehensive 360° project solutions, offering a full range of MEP (Mechanical, Electrical, and Plumbing) as well as Civil and Interior services for both multinational corporations and domestics.</p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-4 col-xl-4 contact">
+        <!-- <h4>Address</h4> -->
+         
+        <p><b>Head Office</b></p>
+        <p class="footer-adresses-block">  <span><i class="fas fa-map-marker-alt"></i></span> <span>Plot-56, Pocket-1, Jasola Vihar, New Delhi - 110025 </span> </p>     
+       
+       <p><b>Branch Office</b></p>
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Shop No 87, S No 9/2, J J Chambers, Yerwada, Pune, Maharashtra, 411006 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>First Floor, 1-87/12, Rai Durg Shaikpet, Hyderabad, Telangana, 500008 </span> </p>
+     
+        <p class="footer-adresses-block"> <span><i class="fas fa-map-marker-alt"></i></span> <span>Unit No 204, 2nd Floor, Sofia Choice, St Mark Road, Bangalore-560001.  </span> </p>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-2 col-xl-2 quick-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="csr-initiatives.html">CSR Initiatives</a></li><!--  <li><a href="press-release.html">Press Release</a></li>-->
+          <li><a href="solutions.html">Solutions</a></li>
+		  <li><a href="projects.html">Projects</a></li>
+			<li><a href="careers.html">Career</a></li>
+          <li><a href="clients.html">Our Clients</a></li>
+          <li><a href="contact.php">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-footer col-md-6 col-sm-6 col-xs-12 col-lg-3 col-xl-3 follow">
+        <h4>Contact Us</h4>
+         <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-98100 45028</span></p>
+           <p><i class="fas fa-phone" style="transform: scaleX(-1);"></i> <span>+91-81308 02381</span></p>
+        <p><i class="fas fa-envelope"></i> <span>info@nutechcontracts.com </span></p>
+        <br><h4>Follow Us at</h4>
+	<ul class="social-icons">
+          <li> <a href="#"><i class="fab fa-linkedin"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-twitter"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-facebook"></i></a> </li>
+          <li> <a href="#"><i class="fab fa-instagram"></i></a> </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p>&copy; 2025 Nutech Contracts Pvt. Ltd. All Rights Reserved.</p>
+</div>
+<script src="./sidebar.js"></script>
+<!-- Footer End Here -->    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script>
+<script src="./generalscript.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+body {
+  /* font-family: Arial, sans-serif; */
+  background-color: #f5f5f5;
+  /* margin: 0; */
+  /* padding: 20px; */
+  /* color: #333; */
+}
+
+section {
+  padding: 40px 0;
+}
+
+.container-fields {
+  max-width: 800px;
+  /* background: white; */
+  padding: 20px;
+  border-radius: 10px;
+  /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+  margin: auto;
+}
+
+.container-fields h2 {
+  margin-bottom: 40px;
+  color: #d32f2f;
+  /* text-align: center; */
+}
+
+.container-fields .form-group {
+  display: flex;
+  align-items: center;
+  /* margin-bottom: 15px; */
+}
+
+.container-fields .form-group label {
+  width: 35%;
+  /* font-weight: bold; */
+}
+
+.container-fields .form-group input,
+.container-fields .form-group select,
+.container-fields .form-group textarea {
+  width: 65%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.container-fields textarea {
+  height: 60px;
+  resize: none;
+}
+
+.container-fields .form-section {
+  margin-top: 20px;
+  padding-top: 15px;
+  /* border-top: 2px solid #d32f2f; */
+}
+
+.container-fields .phone-group {
+  display: flex;
+  align-items: center;
+}
+
+.container-fields .phone-group select {
+  width: 20%;
+  margin-right: 5px;
+}
+
+.container-fields .phone-group input {
+  width: 45%;
+}
+
+.container-fields .button-container {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.container-fields button {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin: 5px;
+  width: 150px;
+}
+
+.container-fields button:hover {
+  background-color: #b71c1c;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container-fields .form-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .container-fields .form-group label {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+
+  .container-fields .form-group input,
+  .container-fields .form-group select,
+  .container-fields .form-group textarea {
+    width: 100%;
+  }
+
+  .container-fields .phone-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .container-fields .phone-group select,
+  .container-fields .phone-group input {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+}

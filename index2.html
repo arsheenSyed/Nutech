@@ -1,0 +1,113 @@
+<section class="section-6 overlapping-section">
+  <div class="content">
+    <h2>Our Vision for Sustainability</h2>
+    <p>
+      At Nutech, sustainability fuels our innovation. We deliver eco-smart
+      solutions across electrical, mechanical, firefighting, plumbing, and
+      interior fit-out services, cutting down environmental impact and paving
+      the way for a greener, safer tomorrow.
+    </p>
+    <a href="#learn-more" class="button">Explore More</a>
+  </div>
+  <div class="image-container">
+    <img
+      src="./gallery/pexels-pixabay-414807.jpg"
+      alt="Sustainability Vision"
+    />
+  </div>
+</section>
+
+<style>
+  /* Content Box */
+
+  .overlapping-section.section-6 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 100px auto;
+    gap: 40px;
+    padding: 20px;
+  }
+
+  .section-6 .content {
+    flex: 1;
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transform: translateY(-30px); /* Floating effect */
+  }
+
+  .section-6 .content h2 {
+    color: #e01f22;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .section-6 .content p {
+    color: #555;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+
+  .section-6 .content .button {
+    background-color: #e01f22;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+  }
+
+  .section-6 .content .button:hover {
+    background-color: #cc0000;
+    transform: scale(1.05); /* Slightly enlarge on hover */
+  }
+
+  /* Image Container */
+  .section-6 .image-container {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .section-6 .image-container img {
+    width: 90%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    transform: translateY(20px); /* Slight offset for depth */
+  }
+
+  /* Section Background */
+  .section-6.overlapping-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 110%;
+    height: 100%;
+    /* background: linear-gradient(
+    135deg,
+    #ff4d4d,
+    #ffffff
+  );  */
+    z-index: 0;
+    border-radius: 25px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  }
+
+  /* section-6 */
+</style>

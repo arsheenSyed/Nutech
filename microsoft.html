@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Nutech Contracts | MEP Services | Electrical Services | Interior Fitouts | Clean Room </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"/>
+
+    <!-- fontawesome icons -->
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+
+    <!-- index.css -->
+
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/projects.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+
+    <!-- Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2? family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"/>
+
+    <!-- odometer  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css"/>
+
+    <!-- bebase bueue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+
+    <!-- slider -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <link rel="stylesheet" href="./css/microsoft.css" />
+  </head>
+<body>
+     <div class="topbar-wrapper">
+    <div class="topbar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="logo"><a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a></div>
+        <div class="hamburger-mobile"
+          id="hamburger-mobile"
+          onclick="toggleSidebar()"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <!-- Overlay -->
+    <div class="overlay-mobile"
+      id="overlay-mobile"
+      onclick="toggleSidebar()"
+    ></div>
+
+     <div class="sidebar-mobile" id="mySidebar-mobile">
+      <button class="close-btn-mobile" onclick="toggleSidebar()">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <a href="./index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="./about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="./solutions.html"><i class="fas fa-lightbulb"></i> Solutions</a>
+
+      <button class="dropdown-btn-mobile">
+        <i class="fas fa-industry"></i> Sectors
+        <i class="fas fa-chevron-down chevron"></i>
+      </button>
+      <div class="dropdown-container-mobile">
+        <a href="./infrastructure.html">Infrastructure</a>
+        <a href="./interior-fit-outs.html">Interior Fit Outs</a>
+        <a href="./data-center.html">Data Center</a>
+        <a href="./renewable-energy.html">Renewable Energy</a>
+        <a href="./transmission-distribution.html"
+          >Transmission & Distribution</a
+        >
+        <a href="./cleaning-room.html">Clean Room</a>
+      </div>
+
+      <a href="./projects111.html"
+        ><i class="fas fa-project-diagram"></i> Projects</a
+      >
+      <a href="./csr-initiatives.html"
+        ><i class="fas fa-hand-holding-heart"></i> CSR Initiatives</a
+      >
+      <a href="./careers.html"><i class="fas fa-briefcase"></i> Careers</a>
+
+      <button class="dropdown-btn-mobile">
+        <i class="fas fa-envelope"></i> Contact
+        <i class="fas fa-chevron-down chevron"></i>
+      </button>
+      <div class="dropdown-container-mobile">
+        <a href="contact.php">Contact</a>
+        <a href="vendor-registration.php">Vendor Registration</a>
+      </div>
+    </div>
+    </div>
+    <!--Header navbar Start-->
+<nav class="navbar navbar-expand-xl navbar-light cust-navbar home-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a>
+    <!--    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"></span> </button> -->
+        <button
+        id="hamburger-outer"
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <div class="hamburger" id="hamburger">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div> </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item active1"> <a class="nav-link active" href="./index.html">Home</a> </li>
+         <li class="nav-item"><a class="nav-link" href="./about.html">About </a></li> 
+        <li class="nav-item active1"> <a class="nav-link active" href="./solutions.html">Solutions</a> </li>
+        <li class="nav-item cust-dropdown" id="drop-1"> <a class="nav-link" href="#">Sectors<i class="fas fa-chevron-down"></i></a><!-- mega dropdown section -->
+          <div class="mega-dropdown">
+            <div class="container">
+              <div class="row">
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./infrastructure.html"> <img src="./gallery/homeVideos/infrastructure.png"                         alt="Infrastructure "/> <h4>Infrastructure</h4> </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./interior-fit-outs.html"> <img
+                          src="./gallery/homeVideos/interior-fitouts.png"
+                          alt="Interior fit outs"/>
+                    <h4>Interior Fit Outs</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./data-center.html"> <img
+                          src="./gallery/homeVideos/data-center.png"
+                          alt="Data Center"/>
+                    <h4>Data Center</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./renewable-energy.html"
+                        ><img
+                          src="./gallery/homeVideos/renewable-energy.png"
+                          alt="Renewable Energy"/>
+                    <h4>Renewable Energy</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./transmission-distribution.html"> <img
+                          src="./gallery/homeVideos/tranmission-distribution.png"
+                          alt="Transmission & Distribution"/>
+                    <h4>Transmission & Distribution</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./cleaning-room.html"> <img
+                          src="./gallery/homeVideos/clean-room.png"
+                          alt="Cleaning Room"/>
+                    <h4>Clean Room</h4>
+                    </a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+          <li class="nav-item"> <a class="nav-link" href="./projects.html">Projects </a> </li>
+        <li class="nav-item"><a class="nav-link" href="./csr-initiatives.html">CSR Initiatives</a></li><!-- <li class="nav-item"> <a class="nav-link" href="./press-release.html">Press Release </a> </li>-->
+        <!--<li class="nav-item"> <a class="nav-link" href="./careers.html">Career </a> </li>-->
+        <li class="nav-item dropdown-top-heading"  id="drop-2"> <a class="nav-link" href="./contact.html"> Contact <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul> <li><a href="contact.php">Contact</a></li> <li> <a href="vendor-registration.php">Vendor Registration</a> </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>      <div class="container"> <a class="navbar-brand" href="index.html"><img class="logo-img" src="./gallery/logos/nav-logo.png"/></a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"></span> </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item active1">
+              <a class="nav-link active" href="./index.html">Home</a>
+            </li>  <li><a href="about.html">About</a></li> 
+     <!-- <li class="nav-item dropdown-top-heading"> <a class="nav-link" href="#"
+                >About <i class="fas fa-chevron-down"></i
+              ></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul>
+                <li><a href="history.html">History</a></li>
+                <li><a href="about.html">Who We are</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>-->
+
+            <li class="nav-item active1">
+              <a class="nav-link active" href="./solutions.html">Solutions</a>
+            </li>
+            <li class="nav-item cust-dropdown">
+              <a class="nav-link" href="#"
+                >Sectors<i class="fas fa-chevron-down"></i
+              ></a><!-- mega dropdown section -->
+          <div class="mega-dropdown">
+            <div class="container">
+              <div class="row">
+				   <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./infrastructure.html"> <img src="./gallery/dropdown/infrastructure.webp"                         alt="Infrastructure "/> <h4>Infrastructure</h4> </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./interior-fit-outs.html"> <img
+                          src="./gallery/dropdown/interior.webp"
+                          alt="Interior fit outs"/>
+                    <h4>Interior Fit Outs</h4>
+                    </a> </div>
+                </div>
+				  <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./data-center.html"> <img
+                          src="./gallery/dropdown/datacenter.webp"
+                          alt="Data Center"/>
+                    <h4>Data Center</h4>
+                    </a> </div>
+                </div>
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./renewable-energy.html"
+                        ><img
+                          src="./gallery/dropdown/solar.webp"
+                          alt="Renewable Energy"/>
+                    <h4>Renewable Energy</h4>
+                    </a> </div>
+                </div>
+                
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./transmission-distribution.html"> <img
+                          src="./gallery/dropdown/transmission.webp"
+                          alt="Transmission & Distribution"/>
+                    <h4>Transmission & Distribution</h4>
+                    </a> </div>
+                </div>
+				  
+                <div class="mega-col col-md-4 col-sm-4 col-xs-4 col-xl-4 col-lg-4">
+                  <div class="dropdown-section"> <a href="./cleaning-room.html"> <img
+                          src="./gallery/dropdown/cleaningroom.webp"
+                          alt="Cleaning Room"/>
+                    <h4>Clean Room</h4>
+                    </a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </li> <li class="nav-item"> <a class="nav-link" href="./projects.html">Projects </a> </li> 
+<!-- <li class="nav-item"> <a class="nav-link" href="./projects.html">Projects </a> </li> 
+<!-- <li class="nav-item dropdown-top-heading"> <a class="nav-link" href="./projects.html"
+                >Projects <i class="fas fa-chevron-down"></i
+              ></a>
+          <div class="dropdown-1">
+            <div class="container">
+              <ul>
+                <li> <a href="upcoming-projects.html">Upcoming Projects</a> </li>
+                <li> <a href="completed-projects.html">Completed Projects</a> </li>
+              </ul>
+            </div>
+          </div>
+        </li>-->-->
+            <li class="nav-item"><a class="nav-link" href="./csr-initiatives.html">CSR Initiatives</a></li><!-- <li class="nav-item"> <a class="nav-link" href="./press-release.html">Press Release </a> </li>--><!--   <li class="nav-item"> <a class="nav-link" href="./careers.php">Career </a> </li>--> <li class="nav-item  dropdown-top-heading"> <a class="nav-link" href="./contact.php"> Contact <i class="fas fa-chevron-down"></i></a>
+
+              <div class="dropdown-1">
+                <div class="container">
+                  <ul>
+                    <li><a href="contact.php">Contact</a></li>
+                    <li>
+                      <a href="vendor-registration.php">Vendor Registration</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--Header navbar End-->
+    <!-- Breadcrumb Section Start -->
+    <div class="container-hero-body">
+      <div class="container-hero contact-container-hero">
+        <!-- Background GIF -->
+        <div class="background">
+          <img
+            src="./gallery/about-section.jpg"
+            alt="About Nutech Contracts "/>
+        </div>
+        <!-- Black Overlay -->
+        <div class="overlay"></div>
+        <div class="content">
+          <h1 class="underline-text">Microsoft</h1>
+        </div>
+      </div>
+    </div>
+    <!-- Breadcrumb Section End -->
+
+    <section class="container">
+      <p>
+        Microsoft’s latest project in Hyderabad marks a strategic move toward
+        advancing the city’s technological landscape. As a rapidly growing hub
+        for IT and innovation, Hyderabad has become a focal point for global
+        technology giants, and Microsoft’s investment further solidifies its
+        importance. The project aims to introduce state-of-the-art digital
+        solutions that will not only benefit enterprises but also contribute to
+        the broader digital economy by enabling small and medium-sized
+        businesses to integrate advanced technology into their operations. One
+        of the primary goals of this initiative is to enhance digital
+        infrastructure, ensuring that businesses and organizations have access
+        to high-performance computing, cloud solutions, and AI-driven services.
+        This investment is expected to drive efficiency across multiple
+        industries, fostering innovation in sectors such as finance, healthcare,
+        and education. By deploying the latest advancements in artificial
+        intelligence and cloud computing, Microsoft seeks to empower enterprises
+        to streamline their operations and adopt a data-driven approach to
+        decision-making.
+      </p>
+      <p>
+        Additionally, the project is expected to create significant employment
+        opportunities, offering roles in areas such as software development,
+        cybersecurity, and IT support. The influx of job opportunities will
+        contribute to skill development among local professionals, equipping
+        them with in-demand technical expertise. Microsoft has consistently
+        supported talent growth through its training programs, and this project
+        is likely to reinforce its efforts in upskilling individuals to meet the
+        evolving demands of the technology industry. Beyond job creation, this
+        initiative will have a ripple effect on the local economy, supporting
+        various businesses through procurement of services, infrastructure
+        development, and increased demand for IT solutions. Local startups and
+        enterprises will benefit from enhanced connectivity and access to
+        cutting-edge technological resources, enabling them to compete on a
+        global scale. This ecosystem-building approach aligns with Microsoft’s
+        long-term vision of fostering a digitally inclusive economy that
+        encourages entrepreneurship and innovation.
+      </p>
+
+      <div class="section">
+        <div class="grid-container">
+          <div class="grid-item big-image">
+            <img src="./gallery/about-section.jpg" alt="Project Image 1" />
+          </div>
+          <div class="grid-item">
+            <img src="./gallery/about-section.jpg" alt="Project Image 2" />
+          </div>
+          <div class="grid-item">
+            <img src="./gallery/contact-section.jpg" alt="Project Image 3" />
+          </div>
+        </div>
+        <p>These images highlight key features and designs of our project.</p>
+      </div>
+
+      <p>
+        Sustainability is also at the forefront of Microsoft’s expansion plans,
+        and this project is expected to incorporate energy-efficient systems and
+        eco-friendly practices. By leveraging green technology and optimizing
+        resource consumption, Microsoft aims to reduce its carbon footprint
+        while maintaining operational excellence. The company’s commitment to
+        sustainability ensures that its new digital infrastructure aligns with
+        global environmental goals, setting a benchmark for future
+        technology-driven initiatives in India. Through this ambitious project,
+        Microsoft continues to reaffirm its role as a key driver of
+        technological progress in India. The company’s investment in Hyderabad
+        reflects a broader commitment to fostering digital transformation,
+        supporting business innovation, and enhancing the overall technological
+        ecosystem. As execution progresses, this initiative is set to bring
+        long-term benefits to the region, strengthening Hyderabad’s position as
+        a global technology powerhouse.
+      </p>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col col-md-3 col-sm-3 col-xs-3 col-sm-3 company-description"
+          >
+            <h4>Nutech</h4>
+            <p>
+              Nutech delivers innovative, sustainable solutions in Interior
+              Fit-outs, Renewable Energy, Data Centers, Clean Rooms, and
+              Transmission & Distribution.
+            </p>
+          </div>
+          <div class="col col-md-3 col-sm-3 col-xs-3 col-sm-3 contact">
+            <h4>Contact</h4>
+            <p><i class="fas fa-phone"></i> <span>+91-98100 45028</span></p>
+            <p><i class="fas fa-envelope"></i> <span>info@nutechcontracts.com </span></p>
+            <p>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Plot-56, Pocket-1, Jasola Vihar, New Delhi - 110025</span>
+            </p>
+          </div>
+          <div class="col col-md-3 col-sm-3 col-xs-3 col-sm-3 quick-links">
+            <h4>Quick Links</h4>
+              <ul> 
+          <li><a href="csr-initiatives.html">CSR Initiatives</a></li><!--  <li><a href="press-release.html">Press Release</a></li>-->
+          <li><a href="careers.php">Career</a></li>
+<li><a href="clients.html">Our Clients</a></li>
+          <li><a href="contact.php">Contact Us</a></li>
+        </ul></div>
+          <div class="col col-md-3 col-sm-3 col-xs-3 col-sm-3 follow">
+            <h4>Follow Us</h4>
+            <ul class="social-icons">
+              <li>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Nutech Contracts Pvt. Ltd. All rights reserved.</p>
+    </div>
+
+    <!-- footer -->
+
+    <script src="./sidebar.js"></script>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+      var map = L.map("map").setView([20.5937, 78.9629], 5); // Center of India
+
+      L.tileLayer(
+        "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+        {
+          attribution: "&copy; <a href='https://carto.com/'>CartoDB</a>",
+        }
+      ).addTo(map);
+
+      // Custom red icon
+      var redIcon = L.icon({
+        iconUrl:
+          "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png",
+        iconSize: [25, 41],
+        iconAnchor: [12, 41],
+        popupAnchor: [1, -34],
+        shadowUrl:
+          "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.3.1/images/marker-shadow.png",
+        shadowSize: [41, 41],
+      });
+
+      // Locations
+      var locations = [
+        { name: "Delhi", coords: [28.7041, 77.1025] },
+        { name: "Bangalore", coords: [12.9716, 77.5946] },
+        { name: "Hyderabad", coords: [17.385, 78.4867] },
+        { name: "Mumbai", coords: [19.076, 72.8777] },
+      ];
+
+      // Add markers
+      locations.forEach(function (location) {
+        L.marker(location.coords, { icon: redIcon })
+          .addTo(map)
+          .bindPopup("<b>" + location.name + "</b>")
+          .openPopup();
+      });
+    </script>    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script>
+      // script.js
+      /*  document.addEventListener("DOMContentLoaded", () => {
+        const dropdown = document.querySelector(".cust-dropdown");
+        const dropdownTitle = document.querySelector(".dropdown-title");
+        const megaDropdown = document.querySelector(".mega-dropdown");
+
+        let timeout; // Timeout variable for delay handling
+
+        // Show dropdown with delay
+        const showDropdown = () => {
+          clearTimeout(timeout); // Clear any previous hiding timeout
+          megaDropdown.style.display = "flex";
+          dropdownTitle.classList.add("active");
+        };
+
+        // Hide dropdown with delay
+        const hideDropdown = () => {
+          timeout = setTimeout(() => {
+            megaDropdown.style.display = "none";
+            dropdownTitle.classList.remove("active");
+          }, 500); // Delay hiding by 200ms
+        };
+
+        // Add event listeners
+        dropdown.addEventListener("mouseenter", showDropdown);
+        dropdown.addEventListener("mouseleave", hideDropdown);
+        megaDropdown.addEventListener("mouseenter", showDropdown);
+        megaDropdown.addEventListener("mouseleave", hideDropdown);
+      });
+*/
+      // ------------------------------------ Odometer ------------------------------------
+
+      // Odometer Elements
+      const odometerElement = document.getElementById("odometer");
+      const odometerElement2 = document.getElementById("odometer2");
+      const odometerElement3 = document.getElementById("odometer3");
+      const odometerElement4 = document.getElementById("odometer4");
+
+      // Intersection Observer API
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              // Start Odometer Animations when the section is visible
+              odometerElement.innerHTML = 17; // Replace with your target number
+              odometerElement2.innerHTML = 500;
+              odometerElement3.innerHTML = 20;
+              odometerElement4.innerHTML = 700;
+
+              // Unobserve the elements once animation is triggered to prevent repetition
+              observer.unobserve(odometerElement);
+              observer.unobserve(odometerElement2);
+              observer.unobserve(odometerElement3);
+              observer.unobserve(odometerElement4);
+            }
+          });
+        },
+        { threshold: 0.5 } // Trigger when 50% of the element is visible
+      );
+
+      // Observe Odometer Elements
+      observer.observe(odometerElement);
+      observer.observe(odometerElement2);
+      observer.observe(odometerElement3);
+      observer.observe(odometerElement4);
+
+      // ------------------------------------ Odometer ------------------------------------
+
+      // -------------------------- swiper -------------------------------------------------
+
+      const swiper = new Swiper(".swiper", {
+        loop: true,
+        autoplay: {
+          delay: 4000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+
+      var swiper2 = new Swiper(".logo-slider", {
+        slidesPerView: 5,
+        spaceBetween: 30,
+        loop: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 5,
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/odometer.min.js"></script>
+  </body>
+</html>

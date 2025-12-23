@@ -1,0 +1,23 @@
+.grid-container {
+  margin: 60px 0;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+
+  align-items: center;
+}
+.big-image {
+  grid-row: span 2;
+}
+.grid-item {
+  /* background: #fff; */
+  /* padding: 15px; */
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.grid-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
